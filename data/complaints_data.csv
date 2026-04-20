@@ -1,0 +1,1201 @@
+complaint_id,department,area,issue_type,date,status,severity
+PMC-00001,Roads,Shivajinagar,Broken Footpath,2024-05-05,Resolved,Medium
+PMC-00002,Roads,Kondhwa,Pothole,2024-10-29,Resolved,Low
+PMC-00003,Water,Aundh,No Water Supply,2024-10-14,Resolved,Medium
+PMC-00004,Roads,Hadapsar,Road Flooding,2024-05-22,Pending,Low
+PMC-00005,Garbage,Chinchwad,Overflowing Bin,2024-05-22,Pending,High
+PMC-00006,Electricity,Shivajinagar,Transformer Issue,2024-11-05,Resolved,Low
+PMC-00007,Roads,Kothrud,Encroachment,2024-02-10,Resolved,High
+PMC-00008,Garbage,Pimpri,Garbage Not Collected,2024-01-24,Pending,Medium
+PMC-00009,Garbage,Magarpatta,Garbage Not Collected,2024-07-13,Resolved,Medium
+PMC-00010,Water,Baner,Pipe Leakage,2024-12-09,Resolved,High
+PMC-00011,Roads,Kothrud,Road Damage,2024-03-24,Resolved,Low
+PMC-00012,Garbage,Chinchwad,Illegal Dumping,2024-12-16,Resolved,Medium
+PMC-00013,Electricity,Koregaon Park,Transformer Issue,2024-07-24,Resolved,Low
+PMC-00014,Garbage,Magarpatta,Overflowing Bin,2024-04-18,Pending,Low
+PMC-00015,Garbage,Wakad,Overflowing Bin,2024-03-12,Resolved,Medium
+PMC-00016,Water,Pimpri,Sewage Overflow,2024-07-23,Pending,High
+PMC-00017,Roads,Viman Nagar,Pothole,2024-03-19,Pending,Medium
+PMC-00018,Roads,Shivajinagar,Encroachment,2024-11-01,Pending,Medium
+PMC-00019,Garbage,Magarpatta,Garbage Not Collected,2024-12-14,Pending,Medium
+PMC-00020,Roads,Hadapsar,Broken Footpath,2024-02-27,Resolved,Low
+PMC-00021,Electricity,Viman Nagar,Transformer Issue,2024-09-13,Pending,Medium
+PMC-00022,Electricity,Pimpri,Illegal Connection,2024-11-07,Resolved,Low
+PMC-00023,Electricity,Yerawada,Illegal Connection,2024-01-01,Resolved,Medium
+PMC-00024,Electricity,Baner,Transformer Issue,2024-05-02,Resolved,High
+PMC-00025,Electricity,Wakad,Power Outage,2024-09-29,Pending,Low
+PMC-00026,Roads,Aundh,Broken Footpath,2024-09-27,Pending,Low
+PMC-00027,Water,Aundh,Pipe Leakage,2024-12-31,Resolved,High
+PMC-00028,Roads,Aundh,Pothole,2024-05-06,Resolved,Low
+PMC-00029,Roads,Hadapsar,Road Damage,2024-01-04,Resolved,Medium
+PMC-00030,Water,Kondhwa,Contaminated Water,2024-02-06,Resolved,Low
+PMC-00031,Roads,Aundh,Road Flooding,2024-10-22,Resolved,Medium
+PMC-00032,Garbage,Kothrud,Garbage Not Collected,2024-12-03,Resolved,Low
+PMC-00033,Roads,Viman Nagar,Pothole,2024-02-01,Resolved,Low
+PMC-00034,Garbage,Hadapsar,Illegal Dumping,2024-10-01,Resolved,Low
+PMC-00035,Water,Hadapsar,No Water Supply,2024-08-14,Pending,High
+PMC-00036,Roads,Aundh,Pothole,2024-02-17,Pending,High
+PMC-00037,Roads,Kothrud,Encroachment,2024-01-31,Resolved,Low
+PMC-00038,Water,Kondhwa,Low Pressure,2024-05-26,Resolved,High
+PMC-00039,Roads,Chinchwad,Road Damage,2024-04-07,Resolved,High
+PMC-00040,Roads,Viman Nagar,Pothole,2024-01-26,Resolved,Medium
+PMC-00041,Garbage,Kothrud,Waste Burning,2024-02-11,Pending,Low
+PMC-00042,Electricity,Magarpatta,Voltage Fluctuation,2024-03-02,Pending,Medium
+PMC-00043,Roads,Shivajinagar,Pothole,2024-08-02,Pending,Medium
+PMC-00044,Water,Hadapsar,Contaminated Water,2024-05-02,Resolved,Low
+PMC-00045,Roads,Wakad,Pothole,2024-01-05,Resolved,High
+PMC-00046,Electricity,Kothrud,Transformer Issue,2024-03-08,Pending,High
+PMC-00047,Water,Kothrud,Sewage Overflow,2024-12-26,Resolved,High
+PMC-00048,Roads,Chinchwad,Road Flooding,2024-06-02,Pending,Low
+PMC-00049,Garbage,Hadapsar,Garbage Not Collected,2024-10-10,Resolved,Low
+PMC-00050,Water,Baner,Contaminated Water,2024-09-15,Resolved,High
+PMC-00051,Electricity,Wakad,Transformer Issue,2024-01-23,Resolved,Medium
+PMC-00052,Roads,Hadapsar,Encroachment,2024-10-09,Pending,Medium
+PMC-00053,Electricity,Yerawada,Faulty Streetlight,2024-10-06,Resolved,Low
+PMC-00054,Roads,Wakad,Pothole,2024-06-06,Resolved,High
+PMC-00055,Electricity,Baner,Faulty Streetlight,2024-12-07,Resolved,Medium
+PMC-00056,Garbage,Baner,Waste Burning,2024-03-20,Pending,Low
+PMC-00057,Electricity,Koregaon Park,Faulty Streetlight,2024-07-30,Resolved,Medium
+PMC-00058,Water,Yerawada,Pipe Leakage,2024-05-16,Resolved,Medium
+PMC-00059,Water,Shivajinagar,Low Pressure,2024-04-23,Pending,High
+PMC-00060,Garbage,Magarpatta,Illegal Dumping,2024-01-13,Pending,Low
+PMC-00061,Water,Shivajinagar,Contaminated Water,2024-06-28,Pending,Low
+PMC-00062,Garbage,Aundh,Garbage Not Collected,2024-02-29,Pending,Low
+PMC-00063,Roads,Katraj,Pothole,2024-02-25,Resolved,Low
+PMC-00064,Garbage,Wakad,Waste Burning,2024-02-29,Resolved,Medium
+PMC-00065,Water,Chinchwad,No Water Supply,2024-09-23,Pending,Medium
+PMC-00066,Roads,Viman Nagar,Road Damage,2024-07-05,Resolved,High
+PMC-00067,Roads,Chinchwad,Pothole,2024-06-02,Resolved,Medium
+PMC-00068,Water,Chinchwad,Sewage Overflow,2024-03-06,Resolved,Medium
+PMC-00069,Water,Viman Nagar,Pipe Leakage,2024-11-11,Resolved,Low
+PMC-00070,Garbage,Hadapsar,Illegal Dumping,2024-08-08,Pending,Medium
+PMC-00071,Water,Wakad,Pipe Leakage,2024-09-18,Resolved,High
+PMC-00072,Electricity,Shivajinagar,Illegal Connection,2024-12-05,Pending,Low
+PMC-00073,Garbage,Viman Nagar,Overflowing Bin,2024-04-25,Pending,Low
+PMC-00074,Electricity,Katraj,Illegal Connection,2024-02-07,Resolved,High
+PMC-00075,Roads,Baner,Encroachment,2024-05-04,Resolved,Medium
+PMC-00076,Garbage,Magarpatta,Garbage Not Collected,2024-08-05,Resolved,High
+PMC-00077,Roads,Aundh,Pothole,2024-08-21,Resolved,Medium
+PMC-00078,Roads,Aundh,Broken Footpath,2024-08-14,Resolved,Medium
+PMC-00079,Roads,Magarpatta,Road Flooding,2024-08-16,Pending,Medium
+PMC-00080,Roads,Hadapsar,Road Damage,2024-11-22,Resolved,Medium
+PMC-00081,Roads,Hadapsar,Encroachment,2024-02-09,Pending,Low
+PMC-00082,Water,Kondhwa,No Water Supply,2024-03-11,Resolved,Low
+PMC-00083,Electricity,Kothrud,Voltage Fluctuation,2024-07-27,Resolved,Medium
+PMC-00084,Electricity,Magarpatta,Voltage Fluctuation,2024-10-26,Pending,Low
+PMC-00085,Garbage,Pimpri,No Bin Installed,2024-01-04,Pending,Low
+PMC-00086,Water,Kondhwa,Low Pressure,2024-10-02,Pending,Medium
+PMC-00087,Roads,Hadapsar,Road Damage,2024-05-19,Resolved,Low
+PMC-00088,Water,Chinchwad,Low Pressure,2024-03-25,Pending,High
+PMC-00089,Roads,Kondhwa,Road Flooding,2024-10-15,Pending,Low
+PMC-00090,Roads,Magarpatta,Road Damage,2024-01-26,Resolved,Low
+PMC-00091,Roads,Baner,Encroachment,2024-05-22,Pending,High
+PMC-00092,Electricity,Shivajinagar,Illegal Connection,2024-01-27,Pending,Low
+PMC-00093,Roads,Koregaon Park,Pothole,2024-01-16,Pending,Low
+PMC-00094,Electricity,Kothrud,Faulty Streetlight,2024-08-30,Pending,Medium
+PMC-00095,Water,Chinchwad,Contaminated Water,2024-03-26,Resolved,High
+PMC-00096,Garbage,Kothrud,Overflowing Bin,2024-02-25,Resolved,High
+PMC-00097,Garbage,Baner,Illegal Dumping,2024-02-08,Pending,High
+PMC-00098,Roads,Hadapsar,Road Flooding,2024-03-02,Pending,Medium
+PMC-00099,Electricity,Aundh,Transformer Issue,2024-02-05,Resolved,Low
+PMC-00100,Garbage,Koregaon Park,Garbage Not Collected,2024-08-09,Pending,Medium
+PMC-00101,Garbage,Chinchwad,No Bin Installed,2024-03-31,Pending,High
+PMC-00102,Garbage,Aundh,No Bin Installed,2024-08-26,Resolved,Medium
+PMC-00103,Water,Magarpatta,No Water Supply,2024-05-22,Pending,Low
+PMC-00104,Roads,Pimpri,Encroachment,2024-06-21,Pending,High
+PMC-00105,Water,Koregaon Park,Contaminated Water,2024-05-23,Pending,Medium
+PMC-00106,Water,Shivajinagar,Pipe Leakage,2024-02-13,Resolved,Low
+PMC-00107,Roads,Hadapsar,Encroachment,2024-11-26,Pending,Low
+PMC-00108,Electricity,Hadapsar,Voltage Fluctuation,2024-12-20,Resolved,Medium
+PMC-00109,Water,Aundh,Contaminated Water,2024-08-05,Pending,Medium
+PMC-00110,Water,Wakad,Contaminated Water,2024-05-08,Resolved,Medium
+PMC-00111,Water,Viman Nagar,Pipe Leakage,2024-04-08,Resolved,Medium
+PMC-00112,Garbage,Katraj,Waste Burning,2024-11-01,Resolved,Low
+PMC-00113,Electricity,Hadapsar,Faulty Streetlight,2024-06-03,Resolved,Medium
+PMC-00114,Water,Katraj,Sewage Overflow,2024-05-29,Pending,Low
+PMC-00115,Garbage,Wakad,Garbage Not Collected,2024-10-20,Resolved,Medium
+PMC-00116,Water,Yerawada,Contaminated Water,2024-09-01,Resolved,Low
+PMC-00117,Roads,Pimpri,Pothole,2024-03-18,Resolved,Medium
+PMC-00118,Water,Sinhagad Road,No Water Supply,2024-10-12,Pending,Medium
+PMC-00119,Garbage,Hadapsar,Waste Burning,2024-07-13,Resolved,Low
+PMC-00120,Garbage,Sinhagad Road,Overflowing Bin,2024-10-18,Pending,Medium
+PMC-00121,Garbage,Yerawada,Illegal Dumping,2024-11-16,Resolved,Medium
+PMC-00122,Electricity,Kothrud,Power Outage,2024-03-21,Resolved,Medium
+PMC-00123,Roads,Hadapsar,Road Damage,2024-05-27,Pending,Medium
+PMC-00124,Roads,Chinchwad,Broken Footpath,2024-11-16,Pending,High
+PMC-00125,Electricity,Hadapsar,Faulty Streetlight,2024-05-16,Pending,Low
+PMC-00126,Electricity,Hadapsar,Illegal Connection,2024-05-27,Resolved,Medium
+PMC-00127,Water,Baner,Contaminated Water,2024-09-13,Resolved,Low
+PMC-00128,Roads,Kondhwa,Broken Footpath,2024-11-05,Resolved,Low
+PMC-00129,Garbage,Magarpatta,Waste Burning,2024-10-27,Pending,High
+PMC-00130,Water,Shivajinagar,Pipe Leakage,2024-08-28,Resolved,Low
+PMC-00131,Water,Sinhagad Road,Low Pressure,2024-11-21,Pending,High
+PMC-00132,Water,Hadapsar,No Water Supply,2024-03-23,Resolved,Medium
+PMC-00133,Water,Yerawada,Sewage Overflow,2024-01-19,Resolved,Low
+PMC-00134,Water,Katraj,Low Pressure,2024-09-20,Pending,Low
+PMC-00135,Garbage,Wakad,Garbage Not Collected,2024-04-06,Resolved,Medium
+PMC-00136,Roads,Wakad,Pothole,2024-04-14,Resolved,Low
+PMC-00137,Water,Kondhwa,Low Pressure,2024-03-03,Resolved,Medium
+PMC-00138,Garbage,Chinchwad,Overflowing Bin,2024-10-09,Resolved,Low
+PMC-00139,Water,Magarpatta,No Water Supply,2024-08-24,Pending,Medium
+PMC-00140,Electricity,Yerawada,Transformer Issue,2024-09-17,Pending,Low
+PMC-00141,Roads,Wakad,Encroachment,2024-10-09,Resolved,Low
+PMC-00142,Roads,Viman Nagar,Road Damage,2024-02-05,Resolved,Medium
+PMC-00143,Water,Yerawada,Sewage Overflow,2024-05-16,Pending,Low
+PMC-00144,Water,Pimpri,Low Pressure,2024-03-17,Resolved,Medium
+PMC-00145,Water,Viman Nagar,Low Pressure,2024-08-21,Pending,High
+PMC-00146,Water,Baner,Low Pressure,2024-01-23,Resolved,Medium
+PMC-00147,Garbage,Baner,Illegal Dumping,2024-09-10,Pending,Low
+PMC-00148,Garbage,Baner,Garbage Not Collected,2024-08-13,Pending,High
+PMC-00149,Electricity,Magarpatta,Faulty Streetlight,2024-02-08,Pending,High
+PMC-00150,Roads,Pimpri,Broken Footpath,2024-12-11,Pending,Low
+PMC-00151,Water,Chinchwad,Low Pressure,2024-10-04,Resolved,Low
+PMC-00152,Roads,Kondhwa,Road Damage,2024-02-16,Resolved,Low
+PMC-00153,Roads,Magarpatta,Encroachment,2024-03-26,Pending,High
+PMC-00154,Garbage,Hadapsar,Overflowing Bin,2024-08-08,Resolved,Medium
+PMC-00155,Roads,Koregaon Park,Road Damage,2024-03-30,Resolved,High
+PMC-00156,Water,Kondhwa,Pipe Leakage,2024-04-28,Resolved,Low
+PMC-00157,Water,Shivajinagar,Low Pressure,2024-05-27,Pending,Low
+PMC-00158,Roads,Baner,Road Flooding,2024-06-02,Pending,Low
+PMC-00159,Water,Magarpatta,Pipe Leakage,2024-07-15,Pending,Low
+PMC-00160,Water,Baner,Contaminated Water,2024-12-24,Resolved,High
+PMC-00161,Water,Aundh,No Water Supply,2024-11-06,Pending,High
+PMC-00162,Garbage,Hadapsar,Overflowing Bin,2024-04-22,Pending,Medium
+PMC-00163,Roads,Viman Nagar,Road Damage,2024-11-17,Resolved,Medium
+PMC-00164,Electricity,Koregaon Park,Power Outage,2024-10-23,Resolved,Low
+PMC-00165,Garbage,Hadapsar,No Bin Installed,2024-03-30,Resolved,Medium
+PMC-00166,Garbage,Baner,Waste Burning,2024-05-19,Pending,Low
+PMC-00167,Garbage,Wakad,Overflowing Bin,2024-06-22,Pending,Medium
+PMC-00168,Electricity,Viman Nagar,Faulty Streetlight,2024-12-12,Pending,High
+PMC-00169,Garbage,Baner,No Bin Installed,2024-01-08,Resolved,Low
+PMC-00170,Water,Viman Nagar,Contaminated Water,2024-10-26,Resolved,Medium
+PMC-00171,Water,Chinchwad,Low Pressure,2024-01-13,Pending,High
+PMC-00172,Roads,Pimpri,Encroachment,2024-12-24,Resolved,Low
+PMC-00173,Electricity,Yerawada,Transformer Issue,2024-09-09,Resolved,Low
+PMC-00174,Roads,Baner,Broken Footpath,2024-12-09,Pending,Medium
+PMC-00175,Roads,Pimpri,Road Damage,2024-07-31,Pending,High
+PMC-00176,Garbage,Hadapsar,Overflowing Bin,2024-04-21,Resolved,High
+PMC-00177,Electricity,Chinchwad,Illegal Connection,2024-11-26,Resolved,Low
+PMC-00178,Electricity,Kothrud,Voltage Fluctuation,2024-02-16,Pending,Medium
+PMC-00179,Roads,Shivajinagar,Broken Footpath,2024-05-04,Pending,Medium
+PMC-00180,Water,Koregaon Park,Sewage Overflow,2024-04-16,Pending,High
+PMC-00181,Garbage,Koregaon Park,Waste Burning,2024-01-02,Resolved,High
+PMC-00182,Roads,Koregaon Park,Pothole,2024-12-04,Pending,Low
+PMC-00183,Water,Koregaon Park,Sewage Overflow,2024-06-14,Resolved,Low
+PMC-00184,Electricity,Wakad,Power Outage,2024-02-02,Resolved,Medium
+PMC-00185,Roads,Shivajinagar,Road Flooding,2024-04-23,Pending,Low
+PMC-00186,Garbage,Magarpatta,Waste Burning,2024-06-03,Pending,High
+PMC-00187,Roads,Baner,Pothole,2024-09-08,Pending,Low
+PMC-00188,Garbage,Hadapsar,Illegal Dumping,2024-02-03,Resolved,Medium
+PMC-00189,Roads,Chinchwad,Encroachment,2024-11-01,Resolved,Medium
+PMC-00190,Roads,Shivajinagar,Pothole,2024-12-01,Pending,Medium
+PMC-00191,Garbage,Kothrud,No Bin Installed,2024-04-26,Pending,High
+PMC-00192,Garbage,Hadapsar,Overflowing Bin,2024-12-06,Resolved,High
+PMC-00193,Roads,Shivajinagar,Pothole,2024-02-17,Resolved,Medium
+PMC-00194,Water,Kothrud,No Water Supply,2024-10-27,Pending,Medium
+PMC-00195,Roads,Baner,Encroachment,2024-01-27,Pending,Medium
+PMC-00196,Water,Pimpri,Pipe Leakage,2024-03-20,Pending,Low
+PMC-00197,Electricity,Magarpatta,Transformer Issue,2024-02-28,Pending,Medium
+PMC-00198,Garbage,Magarpatta,Waste Burning,2024-11-10,Pending,Medium
+PMC-00199,Roads,Chinchwad,Broken Footpath,2024-01-15,Resolved,Medium
+PMC-00200,Water,Baner,No Water Supply,2024-04-02,Pending,Medium
+PMC-00201,Water,Kothrud,No Water Supply,2024-02-16,Pending,Low
+PMC-00202,Water,Baner,Contaminated Water,2024-06-08,Pending,Medium
+PMC-00203,Roads,Shivajinagar,Pothole,2024-03-20,Resolved,Medium
+PMC-00204,Roads,Hadapsar,Encroachment,2024-09-05,Resolved,Low
+PMC-00205,Water,Aundh,Contaminated Water,2024-08-08,Resolved,Medium
+PMC-00206,Roads,Aundh,Broken Footpath,2024-01-24,Pending,High
+PMC-00207,Water,Yerawada,Pipe Leakage,2024-05-10,Resolved,Low
+PMC-00208,Roads,Wakad,Road Damage,2024-07-13,Resolved,Low
+PMC-00209,Roads,Chinchwad,Broken Footpath,2024-02-06,Resolved,Medium
+PMC-00210,Roads,Wakad,Pothole,2024-06-09,Resolved,Medium
+PMC-00211,Roads,Baner,Pothole,2024-07-26,Resolved,Low
+PMC-00212,Garbage,Pimpri,Overflowing Bin,2024-02-15,Resolved,Low
+PMC-00213,Roads,Baner,Pothole,2024-07-21,Pending,Medium
+PMC-00214,Water,Viman Nagar,No Water Supply,2024-09-18,Pending,Medium
+PMC-00215,Electricity,Viman Nagar,Transformer Issue,2024-11-26,Pending,Low
+PMC-00216,Electricity,Kothrud,Illegal Connection,2024-03-19,Pending,Medium
+PMC-00217,Electricity,Viman Nagar,Voltage Fluctuation,2024-08-25,Pending,Medium
+PMC-00218,Roads,Kondhwa,Road Flooding,2024-11-25,Pending,Medium
+PMC-00219,Garbage,Pimpri,Illegal Dumping,2024-08-13,Resolved,Low
+PMC-00220,Water,Hadapsar,No Water Supply,2024-06-29,Resolved,Low
+PMC-00221,Roads,Shivajinagar,Broken Footpath,2024-02-09,Pending,High
+PMC-00222,Roads,Baner,Road Flooding,2024-10-10,Pending,Medium
+PMC-00223,Electricity,Kondhwa,Illegal Connection,2024-11-29,Resolved,Medium
+PMC-00224,Roads,Yerawada,Encroachment,2024-02-22,Pending,High
+PMC-00225,Electricity,Pimpri,Power Outage,2024-05-06,Pending,High
+PMC-00226,Roads,Baner,Broken Footpath,2024-07-17,Resolved,Low
+PMC-00227,Roads,Koregaon Park,Broken Footpath,2024-02-03,Resolved,Medium
+PMC-00228,Water,Hadapsar,Sewage Overflow,2024-03-17,Resolved,Medium
+PMC-00229,Electricity,Baner,Voltage Fluctuation,2024-03-07,Pending,High
+PMC-00230,Water,Koregaon Park,Pipe Leakage,2024-12-09,Pending,High
+PMC-00231,Garbage,Shivajinagar,No Bin Installed,2024-09-17,Resolved,Low
+PMC-00232,Electricity,Kothrud,Voltage Fluctuation,2024-04-08,Resolved,Low
+PMC-00233,Electricity,Magarpatta,Power Outage,2024-09-16,Pending,High
+PMC-00234,Electricity,Baner,Illegal Connection,2024-03-08,Resolved,Low
+PMC-00235,Electricity,Chinchwad,Illegal Connection,2024-03-25,Pending,Low
+PMC-00236,Water,Chinchwad,Low Pressure,2024-11-08,Resolved,Medium
+PMC-00237,Roads,Aundh,Broken Footpath,2024-08-28,Pending,Low
+PMC-00238,Roads,Pimpri,Encroachment,2024-08-24,Pending,Medium
+PMC-00239,Roads,Baner,Road Damage,2024-04-12,Pending,Low
+PMC-00240,Water,Pimpri,Contaminated Water,2024-10-10,Pending,Medium
+PMC-00241,Roads,Kothrud,Pothole,2024-03-23,Pending,High
+PMC-00242,Roads,Yerawada,Road Damage,2024-08-18,Pending,High
+PMC-00243,Water,Baner,Low Pressure,2024-02-11,Resolved,Low
+PMC-00244,Garbage,Magarpatta,Overflowing Bin,2024-03-15,Resolved,Low
+PMC-00245,Garbage,Chinchwad,Illegal Dumping,2024-12-27,Resolved,Medium
+PMC-00246,Garbage,Shivajinagar,Illegal Dumping,2024-03-17,Resolved,Medium
+PMC-00247,Roads,Shivajinagar,Broken Footpath,2024-05-01,Resolved,Low
+PMC-00248,Water,Koregaon Park,Low Pressure,2024-02-02,Resolved,High
+PMC-00249,Electricity,Aundh,Faulty Streetlight,2024-03-14,Resolved,Low
+PMC-00250,Water,Pimpri,Pipe Leakage,2024-12-06,Pending,Medium
+PMC-00251,Water,Yerawada,Sewage Overflow,2024-09-16,Pending,Medium
+PMC-00252,Electricity,Magarpatta,Power Outage,2024-11-21,Resolved,Low
+PMC-00253,Garbage,Baner,Garbage Not Collected,2024-06-25,Resolved,Medium
+PMC-00254,Electricity,Pimpri,Transformer Issue,2024-03-09,Resolved,Medium
+PMC-00255,Garbage,Kothrud,No Bin Installed,2024-12-22,Resolved,Low
+PMC-00256,Electricity,Chinchwad,Voltage Fluctuation,2024-01-19,Resolved,Low
+PMC-00257,Electricity,Shivajinagar,Transformer Issue,2024-09-20,Resolved,High
+PMC-00258,Electricity,Pimpri,Transformer Issue,2024-07-01,Pending,Low
+PMC-00259,Roads,Hadapsar,Broken Footpath,2024-08-11,Pending,Medium
+PMC-00260,Garbage,Baner,Illegal Dumping,2024-09-11,Pending,Low
+PMC-00261,Garbage,Hadapsar,Garbage Not Collected,2024-08-05,Resolved,Medium
+PMC-00262,Garbage,Aundh,Overflowing Bin,2024-02-22,Resolved,Medium
+PMC-00263,Water,Pimpri,Low Pressure,2024-03-26,Pending,Low
+PMC-00264,Electricity,Magarpatta,Transformer Issue,2024-11-10,Pending,Low
+PMC-00265,Garbage,Yerawada,Garbage Not Collected,2024-12-09,Pending,Low
+PMC-00266,Garbage,Chinchwad,Garbage Not Collected,2024-03-14,Pending,Medium
+PMC-00267,Roads,Kothrud,Road Damage,2024-11-26,Resolved,Low
+PMC-00268,Roads,Pimpri,Encroachment,2024-07-08,Resolved,Medium
+PMC-00269,Roads,Aundh,Encroachment,2024-06-09,Pending,Low
+PMC-00270,Electricity,Viman Nagar,Voltage Fluctuation,2024-09-22,Resolved,Medium
+PMC-00271,Water,Hadapsar,Low Pressure,2024-04-19,Pending,Low
+PMC-00272,Garbage,Wakad,Garbage Not Collected,2024-03-10,Pending,Medium
+PMC-00273,Garbage,Wakad,Garbage Not Collected,2024-12-15,Pending,High
+PMC-00274,Roads,Aundh,Broken Footpath,2024-06-02,Pending,Medium
+PMC-00275,Garbage,Pimpri,Overflowing Bin,2024-09-17,Resolved,High
+PMC-00276,Water,Wakad,Contaminated Water,2024-10-10,Resolved,Medium
+PMC-00277,Garbage,Kothrud,Garbage Not Collected,2024-02-03,Resolved,High
+PMC-00278,Roads,Viman Nagar,Road Flooding,2024-02-07,Resolved,Low
+PMC-00279,Electricity,Wakad,Illegal Connection,2024-06-25,Resolved,High
+PMC-00280,Roads,Viman Nagar,Road Damage,2024-08-09,Resolved,High
+PMC-00281,Roads,Hadapsar,Road Damage,2024-06-14,Pending,Low
+PMC-00282,Garbage,Aundh,Overflowing Bin,2024-02-10,Resolved,Medium
+PMC-00283,Roads,Kothrud,Broken Footpath,2024-11-10,Resolved,Medium
+PMC-00284,Electricity,Yerawada,Faulty Streetlight,2024-03-28,Pending,Medium
+PMC-00285,Roads,Magarpatta,Road Flooding,2024-01-22,Pending,Low
+PMC-00286,Electricity,Pimpri,Illegal Connection,2024-05-15,Pending,Medium
+PMC-00287,Water,Pimpri,Low Pressure,2024-11-17,Resolved,Medium
+PMC-00288,Water,Hadapsar,Low Pressure,2024-06-01,Resolved,Medium
+PMC-00289,Electricity,Baner,Voltage Fluctuation,2024-04-14,Resolved,Low
+PMC-00290,Garbage,Hadapsar,Overflowing Bin,2024-07-23,Resolved,Low
+PMC-00291,Roads,Hadapsar,Encroachment,2024-03-03,Resolved,Low
+PMC-00292,Electricity,Hadapsar,Voltage Fluctuation,2024-11-11,Resolved,High
+PMC-00293,Garbage,Yerawada,Overflowing Bin,2024-04-07,Pending,Medium
+PMC-00294,Roads,Wakad,Broken Footpath,2024-09-11,Resolved,High
+PMC-00295,Garbage,Kothrud,Overflowing Bin,2024-01-25,Resolved,Medium
+PMC-00296,Garbage,Chinchwad,No Bin Installed,2024-05-26,Resolved,High
+PMC-00297,Garbage,Viman Nagar,No Bin Installed,2024-07-06,Resolved,Low
+PMC-00298,Roads,Baner,Broken Footpath,2024-02-07,Resolved,Medium
+PMC-00299,Roads,Koregaon Park,Road Flooding,2024-12-14,Resolved,Low
+PMC-00300,Electricity,Baner,Transformer Issue,2024-10-12,Pending,Medium
+PMC-00301,Electricity,Aundh,Illegal Connection,2024-01-21,Resolved,Low
+PMC-00302,Water,Wakad,Low Pressure,2024-03-17,Resolved,Medium
+PMC-00303,Water,Pimpri,Pipe Leakage,2024-07-20,Pending,Medium
+PMC-00304,Water,Baner,Sewage Overflow,2024-09-29,Resolved,Medium
+PMC-00305,Roads,Shivajinagar,Broken Footpath,2024-12-10,Resolved,Low
+PMC-00306,Water,Kondhwa,No Water Supply,2024-11-01,Resolved,High
+PMC-00307,Garbage,Pimpri,Garbage Not Collected,2024-10-25,Resolved,Medium
+PMC-00308,Garbage,Viman Nagar,No Bin Installed,2024-03-16,Pending,Low
+PMC-00309,Roads,Chinchwad,Road Damage,2024-01-10,Resolved,Low
+PMC-00310,Water,Kothrud,Sewage Overflow,2024-11-09,Pending,High
+PMC-00311,Electricity,Kothrud,Faulty Streetlight,2024-10-14,Resolved,Medium
+PMC-00312,Roads,Hadapsar,Road Damage,2024-08-23,Pending,Low
+PMC-00313,Water,Viman Nagar,Contaminated Water,2024-11-08,Pending,High
+PMC-00314,Water,Yerawada,Contaminated Water,2024-05-27,Pending,Medium
+PMC-00315,Roads,Wakad,Road Flooding,2024-05-20,Resolved,Medium
+PMC-00316,Roads,Kondhwa,Encroachment,2024-06-25,Pending,High
+PMC-00317,Water,Chinchwad,Contaminated Water,2024-08-14,Pending,Medium
+PMC-00318,Water,Koregaon Park,Contaminated Water,2024-10-14,Pending,Low
+PMC-00319,Roads,Pimpri,Road Damage,2024-01-26,Pending,Medium
+PMC-00320,Roads,Shivajinagar,Encroachment,2024-06-18,Pending,Low
+PMC-00321,Garbage,Shivajinagar,Waste Burning,2024-03-21,Resolved,High
+PMC-00322,Roads,Kothrud,Broken Footpath,2024-06-13,Resolved,Low
+PMC-00323,Garbage,Chinchwad,Illegal Dumping,2024-09-30,Pending,High
+PMC-00324,Garbage,Baner,Illegal Dumping,2024-01-19,Pending,Low
+PMC-00325,Roads,Yerawada,Broken Footpath,2024-01-20,Resolved,Medium
+PMC-00326,Electricity,Katraj,Transformer Issue,2024-08-20,Pending,Medium
+PMC-00327,Roads,Yerawada,Road Flooding,2024-08-27,Pending,High
+PMC-00328,Garbage,Pimpri,Illegal Dumping,2024-01-08,Pending,Medium
+PMC-00329,Roads,Viman Nagar,Road Damage,2024-11-08,Pending,High
+PMC-00330,Roads,Shivajinagar,Pothole,2024-04-04,Pending,Medium
+PMC-00331,Garbage,Shivajinagar,No Bin Installed,2024-04-30,Resolved,Low
+PMC-00332,Water,Pimpri,Sewage Overflow,2024-01-06,Resolved,Low
+PMC-00333,Water,Chinchwad,Low Pressure,2024-06-06,Resolved,Medium
+PMC-00334,Garbage,Kondhwa,Overflowing Bin,2024-12-19,Pending,High
+PMC-00335,Roads,Kothrud,Road Damage,2024-09-01,Resolved,Medium
+PMC-00336,Roads,Baner,Road Flooding,2024-08-29,Pending,High
+PMC-00337,Garbage,Chinchwad,Waste Burning,2024-02-11,Resolved,Medium
+PMC-00338,Water,Kondhwa,No Water Supply,2024-02-01,Pending,High
+PMC-00339,Roads,Kothrud,Road Flooding,2024-08-14,Resolved,Low
+PMC-00340,Roads,Shivajinagar,Road Flooding,2024-08-16,Pending,Medium
+PMC-00341,Roads,Wakad,Pothole,2024-10-13,Resolved,High
+PMC-00342,Water,Koregaon Park,Pipe Leakage,2024-10-23,Resolved,Low
+PMC-00343,Roads,Aundh,Pothole,2024-02-05,Pending,Medium
+PMC-00344,Water,Kothrud,Pipe Leakage,2024-11-24,Pending,Medium
+PMC-00345,Roads,Sinhagad Road,Encroachment,2024-08-17,Pending,High
+PMC-00346,Roads,Chinchwad,Road Flooding,2024-03-09,Pending,Low
+PMC-00347,Electricity,Aundh,Illegal Connection,2024-03-06,Pending,Low
+PMC-00348,Electricity,Shivajinagar,Transformer Issue,2024-08-25,Pending,Medium
+PMC-00349,Roads,Koregaon Park,Road Damage,2024-08-23,Resolved,Low
+PMC-00350,Garbage,Viman Nagar,Garbage Not Collected,2024-01-17,Pending,Low
+PMC-00351,Garbage,Kondhwa,Garbage Not Collected,2024-05-03,Resolved,Low
+PMC-00352,Electricity,Pimpri,Power Outage,2024-05-05,Pending,Low
+PMC-00353,Water,Kothrud,No Water Supply,2024-03-12,Resolved,Low
+PMC-00354,Garbage,Viman Nagar,Overflowing Bin,2024-10-22,Resolved,Medium
+PMC-00355,Water,Hadapsar,Pipe Leakage,2024-12-04,Resolved,Low
+PMC-00356,Water,Aundh,Sewage Overflow,2024-03-30,Pending,Low
+PMC-00357,Roads,Katraj,Encroachment,2024-09-25,Resolved,Low
+PMC-00358,Electricity,Baner,Illegal Connection,2024-08-30,Resolved,Low
+PMC-00359,Garbage,Kothrud,No Bin Installed,2024-01-30,Resolved,High
+PMC-00360,Electricity,Hadapsar,Faulty Streetlight,2024-06-18,Pending,High
+PMC-00361,Electricity,Viman Nagar,Faulty Streetlight,2024-01-27,Resolved,Medium
+PMC-00362,Roads,Magarpatta,Road Damage,2024-10-27,Pending,Medium
+PMC-00363,Roads,Magarpatta,Broken Footpath,2024-06-04,Pending,Low
+PMC-00364,Garbage,Yerawada,Garbage Not Collected,2024-09-02,Pending,Medium
+PMC-00365,Roads,Baner,Road Damage,2024-10-09,Resolved,Low
+PMC-00366,Roads,Pimpri,Broken Footpath,2024-05-13,Resolved,High
+PMC-00367,Garbage,Viman Nagar,Overflowing Bin,2024-04-14,Resolved,Low
+PMC-00368,Roads,Hadapsar,Road Damage,2024-01-09,Resolved,High
+PMC-00369,Water,Kothrud,Contaminated Water,2024-04-27,Resolved,High
+PMC-00370,Roads,Chinchwad,Broken Footpath,2024-09-07,Pending,Medium
+PMC-00371,Roads,Kothrud,Broken Footpath,2024-03-27,Resolved,Medium
+PMC-00372,Electricity,Kondhwa,Power Outage,2024-09-25,Resolved,High
+PMC-00373,Roads,Viman Nagar,Encroachment,2024-03-11,Pending,Low
+PMC-00374,Roads,Shivajinagar,Road Flooding,2024-08-21,Resolved,Medium
+PMC-00375,Roads,Pimpri,Encroachment,2024-12-03,Resolved,Low
+PMC-00376,Roads,Shivajinagar,Road Flooding,2024-05-20,Resolved,Low
+PMC-00377,Roads,Chinchwad,Encroachment,2024-04-01,Resolved,Low
+PMC-00378,Electricity,Kothrud,Illegal Connection,2024-05-09,Pending,Low
+PMC-00379,Water,Baner,Low Pressure,2024-08-23,Pending,High
+PMC-00380,Roads,Magarpatta,Pothole,2024-02-17,Resolved,Low
+PMC-00381,Roads,Pimpri,Road Damage,2024-02-12,Resolved,Low
+PMC-00382,Garbage,Aundh,Garbage Not Collected,2024-09-27,Pending,Low
+PMC-00383,Garbage,Chinchwad,Waste Burning,2024-08-31,Resolved,High
+PMC-00384,Water,Aundh,No Water Supply,2024-04-01,Pending,Low
+PMC-00385,Garbage,Pimpri,No Bin Installed,2024-02-09,Resolved,Medium
+PMC-00386,Roads,Magarpatta,Road Flooding,2024-06-18,Resolved,Medium
+PMC-00387,Garbage,Chinchwad,Garbage Not Collected,2024-09-13,Pending,Low
+PMC-00388,Electricity,Hadapsar,Power Outage,2024-06-23,Resolved,Medium
+PMC-00389,Roads,Yerawada,Broken Footpath,2024-01-16,Pending,Medium
+PMC-00390,Roads,Hadapsar,Road Flooding,2024-07-11,Resolved,Medium
+PMC-00391,Roads,Shivajinagar,Road Flooding,2024-05-31,Pending,Medium
+PMC-00392,Electricity,Kothrud,Faulty Streetlight,2024-07-18,Resolved,Low
+PMC-00393,Electricity,Hadapsar,Transformer Issue,2024-05-18,Resolved,Low
+PMC-00394,Roads,Aundh,Road Flooding,2024-07-27,Resolved,Low
+PMC-00395,Roads,Pimpri,Broken Footpath,2024-07-16,Resolved,Low
+PMC-00396,Garbage,Viman Nagar,Waste Burning,2024-05-04,Resolved,Low
+PMC-00397,Water,Kothrud,Contaminated Water,2024-05-17,Resolved,Low
+PMC-00398,Roads,Wakad,Encroachment,2024-02-09,Resolved,High
+PMC-00399,Roads,Pimpri,Encroachment,2024-02-24,Resolved,Low
+PMC-00400,Water,Magarpatta,Low Pressure,2024-06-17,Resolved,Low
+PMC-00401,Garbage,Chinchwad,Waste Burning,2024-03-10,Resolved,Medium
+PMC-00402,Roads,Wakad,Road Damage,2024-07-22,Pending,Low
+PMC-00403,Roads,Wakad,Road Flooding,2024-05-04,Resolved,Low
+PMC-00404,Garbage,Baner,Waste Burning,2024-04-12,Resolved,Medium
+PMC-00405,Roads,Aundh,Encroachment,2024-12-28,Resolved,Medium
+PMC-00406,Garbage,Shivajinagar,No Bin Installed,2024-12-10,Resolved,Medium
+PMC-00407,Water,Chinchwad,Low Pressure,2024-07-12,Resolved,High
+PMC-00408,Water,Aundh,Low Pressure,2024-10-05,Resolved,High
+PMC-00409,Garbage,Pimpri,Garbage Not Collected,2024-02-25,Pending,Medium
+PMC-00410,Water,Pimpri,No Water Supply,2024-10-15,Pending,Medium
+PMC-00411,Water,Viman Nagar,Low Pressure,2024-02-24,Resolved,Low
+PMC-00412,Roads,Aundh,Road Flooding,2024-12-18,Resolved,Low
+PMC-00413,Water,Viman Nagar,Sewage Overflow,2024-12-19,Resolved,Low
+PMC-00414,Electricity,Shivajinagar,Voltage Fluctuation,2024-02-13,Pending,High
+PMC-00415,Water,Wakad,Pipe Leakage,2024-09-23,Resolved,Medium
+PMC-00416,Roads,Chinchwad,Broken Footpath,2024-02-04,Pending,High
+PMC-00417,Garbage,Pimpri,Illegal Dumping,2024-05-04,Resolved,Medium
+PMC-00418,Water,Wakad,Low Pressure,2024-04-28,Pending,Medium
+PMC-00419,Electricity,Chinchwad,Voltage Fluctuation,2024-01-15,Pending,High
+PMC-00420,Roads,Shivajinagar,Road Damage,2024-04-15,Resolved,Medium
+PMC-00421,Garbage,Pimpri,Waste Burning,2024-04-05,Resolved,Low
+PMC-00422,Electricity,Chinchwad,Voltage Fluctuation,2024-09-27,Pending,Low
+PMC-00423,Water,Baner,No Water Supply,2024-06-27,Resolved,Medium
+PMC-00424,Electricity,Chinchwad,Transformer Issue,2024-11-10,Resolved,Medium
+PMC-00425,Water,Hadapsar,No Water Supply,2024-04-03,Resolved,Low
+PMC-00426,Water,Pimpri,Sewage Overflow,2024-07-15,Resolved,Medium
+PMC-00427,Roads,Kondhwa,Road Damage,2024-10-11,Resolved,Low
+PMC-00428,Electricity,Magarpatta,Illegal Connection,2024-01-28,Pending,High
+PMC-00429,Electricity,Baner,Illegal Connection,2024-09-15,Pending,Low
+PMC-00430,Roads,Chinchwad,Encroachment,2024-09-07,Resolved,Medium
+PMC-00431,Garbage,Hadapsar,Garbage Not Collected,2024-05-20,Resolved,Low
+PMC-00432,Garbage,Aundh,No Bin Installed,2024-10-08,Resolved,Medium
+PMC-00433,Water,Aundh,Contaminated Water,2024-10-04,Pending,Low
+PMC-00434,Roads,Aundh,Encroachment,2024-02-22,Pending,Medium
+PMC-00435,Water,Magarpatta,No Water Supply,2024-08-18,Pending,High
+PMC-00436,Garbage,Shivajinagar,Illegal Dumping,2024-04-17,Pending,Medium
+PMC-00437,Water,Chinchwad,Low Pressure,2024-03-25,Resolved,Medium
+PMC-00438,Garbage,Koregaon Park,Waste Burning,2024-06-28,Resolved,Medium
+PMC-00439,Electricity,Katraj,Transformer Issue,2024-05-28,Resolved,High
+PMC-00440,Garbage,Koregaon Park,Illegal Dumping,2024-07-29,Pending,High
+PMC-00441,Electricity,Magarpatta,Faulty Streetlight,2024-03-15,Pending,High
+PMC-00442,Roads,Wakad,Road Flooding,2024-11-19,Resolved,Low
+PMC-00443,Roads,Pimpri,Pothole,2024-07-25,Resolved,Low
+PMC-00444,Garbage,Baner,No Bin Installed,2024-06-16,Resolved,High
+PMC-00445,Electricity,Katraj,Transformer Issue,2024-02-02,Pending,Low
+PMC-00446,Garbage,Koregaon Park,No Bin Installed,2024-05-17,Resolved,Low
+PMC-00447,Roads,Kothrud,Encroachment,2024-06-24,Pending,Medium
+PMC-00448,Electricity,Pimpri,Voltage Fluctuation,2024-01-09,Resolved,High
+PMC-00449,Electricity,Yerawada,Faulty Streetlight,2024-12-18,Pending,High
+PMC-00450,Garbage,Magarpatta,Garbage Not Collected,2024-12-01,Resolved,Low
+PMC-00451,Roads,Pimpri,Pothole,2024-07-21,Pending,Medium
+PMC-00452,Garbage,Wakad,Garbage Not Collected,2024-12-26,Resolved,Low
+PMC-00453,Electricity,Pimpri,Illegal Connection,2024-12-14,Resolved,Low
+PMC-00454,Water,Kothrud,Low Pressure,2024-12-21,Resolved,Low
+PMC-00455,Water,Viman Nagar,No Water Supply,2024-02-22,Pending,High
+PMC-00456,Garbage,Viman Nagar,Illegal Dumping,2024-11-24,Pending,Low
+PMC-00457,Roads,Shivajinagar,Road Damage,2024-08-13,Resolved,Low
+PMC-00458,Garbage,Kondhwa,Waste Burning,2024-12-17,Resolved,Low
+PMC-00459,Garbage,Kothrud,Garbage Not Collected,2024-10-28,Pending,Low
+PMC-00460,Roads,Koregaon Park,Road Damage,2024-05-21,Pending,Low
+PMC-00461,Roads,Viman Nagar,Broken Footpath,2024-12-19,Resolved,High
+PMC-00462,Water,Pimpri,Pipe Leakage,2024-07-19,Resolved,Low
+PMC-00463,Garbage,Yerawada,No Bin Installed,2024-07-16,Resolved,Medium
+PMC-00464,Roads,Aundh,Pothole,2024-07-03,Pending,Low
+PMC-00465,Garbage,Aundh,Overflowing Bin,2024-10-06,Pending,Medium
+PMC-00466,Garbage,Viman Nagar,Garbage Not Collected,2024-10-27,Resolved,Low
+PMC-00467,Electricity,Shivajinagar,Voltage Fluctuation,2024-09-16,Resolved,Medium
+PMC-00468,Garbage,Wakad,No Bin Installed,2024-02-12,Pending,Medium
+PMC-00469,Electricity,Shivajinagar,Power Outage,2024-09-18,Pending,High
+PMC-00470,Water,Pimpri,No Water Supply,2024-06-07,Pending,Medium
+PMC-00471,Garbage,Shivajinagar,Garbage Not Collected,2024-08-10,Resolved,Medium
+PMC-00472,Electricity,Chinchwad,Faulty Streetlight,2024-03-02,Resolved,Low
+PMC-00473,Electricity,Wakad,Transformer Issue,2024-09-24,Pending,High
+PMC-00474,Water,Viman Nagar,Contaminated Water,2024-03-01,Pending,Low
+PMC-00475,Garbage,Hadapsar,Garbage Not Collected,2024-05-14,Pending,Medium
+PMC-00476,Electricity,Wakad,Transformer Issue,2024-01-29,Resolved,Medium
+PMC-00477,Water,Hadapsar,No Water Supply,2024-10-20,Pending,Low
+PMC-00478,Garbage,Shivajinagar,Garbage Not Collected,2024-05-05,Resolved,Low
+PMC-00479,Garbage,Kothrud,Garbage Not Collected,2024-10-10,Pending,Medium
+PMC-00480,Roads,Hadapsar,Road Damage,2024-08-01,Pending,Low
+PMC-00481,Garbage,Pimpri,Garbage Not Collected,2024-09-14,Pending,Low
+PMC-00482,Water,Aundh,No Water Supply,2024-07-24,Resolved,Medium
+PMC-00483,Water,Magarpatta,Contaminated Water,2024-02-14,Resolved,Low
+PMC-00484,Water,Aundh,Contaminated Water,2024-11-14,Resolved,Low
+PMC-00485,Garbage,Sinhagad Road,Illegal Dumping,2024-10-06,Pending,Low
+PMC-00486,Electricity,Baner,Faulty Streetlight,2024-10-04,Resolved,High
+PMC-00487,Garbage,Shivajinagar,No Bin Installed,2024-06-06,Resolved,Medium
+PMC-00488,Water,Wakad,No Water Supply,2024-03-13,Pending,Low
+PMC-00489,Garbage,Kondhwa,Waste Burning,2024-07-30,Pending,Low
+PMC-00490,Garbage,Shivajinagar,Garbage Not Collected,2024-09-15,Pending,High
+PMC-00491,Roads,Wakad,Road Damage,2024-05-01,Resolved,High
+PMC-00492,Water,Magarpatta,Contaminated Water,2024-06-11,Resolved,Low
+PMC-00493,Garbage,Kothrud,Waste Burning,2024-02-25,Resolved,Low
+PMC-00494,Roads,Baner,Road Flooding,2024-07-02,Pending,Low
+PMC-00495,Water,Hadapsar,No Water Supply,2024-02-16,Resolved,Medium
+PMC-00496,Garbage,Chinchwad,Garbage Not Collected,2024-04-20,Pending,Low
+PMC-00497,Electricity,Hadapsar,Transformer Issue,2024-07-21,Resolved,Medium
+PMC-00498,Water,Sinhagad Road,No Water Supply,2024-07-26,Pending,Medium
+PMC-00499,Roads,Shivajinagar,Pothole,2024-03-12,Resolved,Low
+PMC-00500,Garbage,Hadapsar,Illegal Dumping,2024-07-24,Resolved,Medium
+PMC-00501,Roads,Pimpri,Broken Footpath,2024-02-08,Resolved,Low
+PMC-00502,Garbage,Wakad,Illegal Dumping,2024-02-17,Pending,High
+PMC-00503,Electricity,Wakad,Faulty Streetlight,2024-10-20,Resolved,Medium
+PMC-00504,Roads,Baner,Encroachment,2024-03-29,Pending,High
+PMC-00505,Roads,Kothrud,Road Flooding,2024-11-13,Resolved,Medium
+PMC-00506,Roads,Kondhwa,Encroachment,2024-02-01,Resolved,Low
+PMC-00507,Water,Pimpri,Sewage Overflow,2024-05-07,Pending,High
+PMC-00508,Garbage,Koregaon Park,Overflowing Bin,2024-09-02,Resolved,Medium
+PMC-00509,Garbage,Aundh,No Bin Installed,2024-05-18,Resolved,Low
+PMC-00510,Water,Kondhwa,Contaminated Water,2024-01-30,Pending,Medium
+PMC-00511,Water,Pimpri,Pipe Leakage,2024-03-22,Resolved,Medium
+PMC-00512,Water,Koregaon Park,No Water Supply,2024-04-22,Pending,High
+PMC-00513,Garbage,Sinhagad Road,Illegal Dumping,2024-03-31,Resolved,Low
+PMC-00514,Garbage,Baner,Waste Burning,2024-01-15,Pending,Low
+PMC-00515,Roads,Kothrud,Road Damage,2024-09-09,Resolved,Low
+PMC-00516,Electricity,Shivajinagar,Illegal Connection,2024-04-22,Resolved,Medium
+PMC-00517,Water,Pimpri,Pipe Leakage,2024-06-23,Pending,High
+PMC-00518,Water,Shivajinagar,Sewage Overflow,2024-12-26,Pending,Medium
+PMC-00519,Garbage,Magarpatta,Garbage Not Collected,2024-07-10,Pending,Medium
+PMC-00520,Roads,Baner,Broken Footpath,2024-03-10,Pending,Medium
+PMC-00521,Roads,Pimpri,Encroachment,2024-11-28,Resolved,Medium
+PMC-00522,Roads,Kondhwa,Road Flooding,2024-07-01,Resolved,Medium
+PMC-00523,Electricity,Hadapsar,Transformer Issue,2024-03-06,Resolved,Low
+PMC-00524,Roads,Pimpri,Road Flooding,2024-01-17,Resolved,Low
+PMC-00525,Garbage,Pimpri,Waste Burning,2024-02-23,Pending,Low
+PMC-00526,Garbage,Hadapsar,Overflowing Bin,2024-03-26,Pending,High
+PMC-00527,Roads,Viman Nagar,Broken Footpath,2024-08-16,Resolved,Low
+PMC-00528,Roads,Baner,Pothole,2024-01-01,Resolved,Low
+PMC-00529,Water,Kothrud,Low Pressure,2024-09-09,Pending,Low
+PMC-00530,Water,Koregaon Park,Sewage Overflow,2024-11-29,Pending,Low
+PMC-00531,Roads,Koregaon Park,Pothole,2024-05-30,Resolved,Low
+PMC-00532,Electricity,Baner,Voltage Fluctuation,2024-03-23,Pending,Medium
+PMC-00533,Garbage,Shivajinagar,Waste Burning,2024-11-10,Pending,Medium
+PMC-00534,Roads,Chinchwad,Road Flooding,2024-08-10,Resolved,Low
+PMC-00535,Water,Kothrud,Sewage Overflow,2024-10-03,Resolved,Low
+PMC-00536,Water,Shivajinagar,Sewage Overflow,2024-10-08,Pending,Low
+PMC-00537,Water,Wakad,Contaminated Water,2024-12-04,Pending,Medium
+PMC-00538,Electricity,Kothrud,Transformer Issue,2024-02-11,Resolved,Low
+PMC-00539,Garbage,Wakad,Overflowing Bin,2024-02-16,Pending,Low
+PMC-00540,Water,Baner,Pipe Leakage,2024-08-16,Resolved,Low
+PMC-00541,Water,Magarpatta,Sewage Overflow,2024-02-01,Resolved,Medium
+PMC-00542,Electricity,Chinchwad,Illegal Connection,2024-07-30,Pending,Medium
+PMC-00543,Roads,Magarpatta,Road Flooding,2024-08-02,Pending,Medium
+PMC-00544,Garbage,Pimpri,Illegal Dumping,2024-08-31,Resolved,Low
+PMC-00545,Garbage,Shivajinagar,Waste Burning,2024-09-21,Pending,Medium
+PMC-00546,Roads,Kothrud,Encroachment,2024-03-29,Pending,Low
+PMC-00547,Water,Kothrud,No Water Supply,2024-08-04,Resolved,Medium
+PMC-00548,Water,Koregaon Park,Pipe Leakage,2024-10-31,Resolved,High
+PMC-00549,Electricity,Baner,Voltage Fluctuation,2024-10-09,Resolved,Low
+PMC-00550,Roads,Magarpatta,Road Flooding,2024-10-27,Resolved,Low
+PMC-00551,Water,Kothrud,Sewage Overflow,2024-10-25,Pending,High
+PMC-00552,Roads,Shivajinagar,Broken Footpath,2024-10-01,Pending,High
+PMC-00553,Roads,Pimpri,Encroachment,2024-01-20,Resolved,Low
+PMC-00554,Roads,Chinchwad,Encroachment,2024-01-20,Resolved,High
+PMC-00555,Electricity,Wakad,Transformer Issue,2024-07-09,Pending,High
+PMC-00556,Water,Wakad,No Water Supply,2024-04-26,Resolved,High
+PMC-00557,Garbage,Hadapsar,No Bin Installed,2024-11-05,Pending,Low
+PMC-00558,Water,Koregaon Park,Low Pressure,2024-09-21,Pending,High
+PMC-00559,Electricity,Hadapsar,Illegal Connection,2024-07-25,Resolved,High
+PMC-00560,Electricity,Kothrud,Faulty Streetlight,2024-01-30,Resolved,Medium
+PMC-00561,Garbage,Chinchwad,Overflowing Bin,2024-07-07,Pending,Medium
+PMC-00562,Roads,Kothrud,Pothole,2024-05-03,Resolved,Medium
+PMC-00563,Electricity,Magarpatta,Illegal Connection,2024-10-09,Resolved,Low
+PMC-00564,Garbage,Viman Nagar,Garbage Not Collected,2024-05-25,Resolved,Low
+PMC-00565,Garbage,Viman Nagar,Illegal Dumping,2024-04-23,Pending,Medium
+PMC-00566,Water,Baner,No Water Supply,2024-12-15,Resolved,High
+PMC-00567,Roads,Shivajinagar,Broken Footpath,2024-11-07,Pending,Low
+PMC-00568,Garbage,Pimpri,No Bin Installed,2024-07-11,Pending,Medium
+PMC-00569,Water,Hadapsar,Sewage Overflow,2024-11-15,Resolved,Low
+PMC-00570,Roads,Chinchwad,Broken Footpath,2024-10-14,Pending,Medium
+PMC-00571,Water,Shivajinagar,No Water Supply,2024-06-21,Pending,Medium
+PMC-00572,Garbage,Hadapsar,Overflowing Bin,2024-04-06,Resolved,Medium
+PMC-00573,Garbage,Koregaon Park,Waste Burning,2024-07-25,Pending,Medium
+PMC-00574,Garbage,Chinchwad,Overflowing Bin,2024-05-12,Pending,Low
+PMC-00575,Garbage,Pimpri,Waste Burning,2024-04-07,Resolved,Medium
+PMC-00576,Roads,Pimpri,Encroachment,2024-12-09,Resolved,Low
+PMC-00577,Electricity,Chinchwad,Illegal Connection,2024-04-02,Resolved,Medium
+PMC-00578,Garbage,Viman Nagar,Waste Burning,2024-04-03,Pending,High
+PMC-00579,Water,Hadapsar,Contaminated Water,2024-08-03,Pending,Low
+PMC-00580,Water,Hadapsar,No Water Supply,2024-08-28,Resolved,Medium
+PMC-00581,Roads,Pimpri,Encroachment,2024-04-09,Pending,High
+PMC-00582,Water,Shivajinagar,Pipe Leakage,2024-03-11,Pending,Low
+PMC-00583,Garbage,Kondhwa,No Bin Installed,2024-03-14,Resolved,Medium
+PMC-00584,Garbage,Wakad,Illegal Dumping,2024-06-09,Pending,Low
+PMC-00585,Water,Viman Nagar,Pipe Leakage,2024-10-22,Pending,Medium
+PMC-00586,Garbage,Shivajinagar,Waste Burning,2024-08-10,Pending,Low
+PMC-00587,Garbage,Baner,Garbage Not Collected,2024-09-30,Resolved,Low
+PMC-00588,Electricity,Hadapsar,Illegal Connection,2024-04-07,Resolved,Low
+PMC-00589,Garbage,Hadapsar,Overflowing Bin,2024-06-08,Resolved,Low
+PMC-00590,Roads,Kothrud,Pothole,2024-06-01,Pending,Medium
+PMC-00591,Roads,Aundh,Encroachment,2024-12-17,Pending,Low
+PMC-00592,Garbage,Baner,Illegal Dumping,2024-03-25,Pending,High
+PMC-00593,Water,Viman Nagar,Pipe Leakage,2024-04-18,Pending,Medium
+PMC-00594,Electricity,Baner,Power Outage,2024-07-11,Pending,Low
+PMC-00595,Roads,Shivajinagar,Pothole,2024-12-04,Pending,High
+PMC-00596,Electricity,Wakad,Power Outage,2024-10-07,Resolved,Medium
+PMC-00597,Water,Chinchwad,No Water Supply,2024-06-03,Resolved,Low
+PMC-00598,Roads,Pimpri,Road Damage,2024-08-02,Pending,Low
+PMC-00599,Roads,Shivajinagar,Pothole,2024-02-24,Resolved,Medium
+PMC-00600,Garbage,Magarpatta,Illegal Dumping,2024-07-02,Pending,Low
+PMC-00601,Electricity,Wakad,Faulty Streetlight,2024-12-18,Pending,Low
+PMC-00602,Electricity,Chinchwad,Power Outage,2024-10-20,Pending,Low
+PMC-00603,Electricity,Aundh,Power Outage,2024-05-11,Pending,Medium
+PMC-00604,Garbage,Hadapsar,Garbage Not Collected,2024-02-21,Pending,High
+PMC-00605,Water,Chinchwad,Low Pressure,2024-02-29,Resolved,Medium
+PMC-00606,Electricity,Magarpatta,Faulty Streetlight,2024-06-17,Resolved,Low
+PMC-00607,Roads,Magarpatta,Pothole,2024-07-09,Pending,Low
+PMC-00608,Water,Yerawada,Contaminated Water,2024-07-16,Pending,Medium
+PMC-00609,Roads,Kondhwa,Road Damage,2024-02-27,Resolved,Medium
+PMC-00610,Garbage,Magarpatta,Garbage Not Collected,2024-08-01,Pending,Medium
+PMC-00611,Roads,Wakad,Road Flooding,2024-07-13,Pending,Medium
+PMC-00612,Garbage,Magarpatta,Illegal Dumping,2024-09-04,Pending,Low
+PMC-00613,Water,Shivajinagar,Contaminated Water,2024-12-01,Resolved,Medium
+PMC-00614,Roads,Viman Nagar,Road Flooding,2024-10-16,Resolved,High
+PMC-00615,Roads,Chinchwad,Road Flooding,2024-02-18,Resolved,Medium
+PMC-00616,Roads,Chinchwad,Encroachment,2024-03-17,Pending,Medium
+PMC-00617,Garbage,Shivajinagar,Illegal Dumping,2024-09-15,Pending,High
+PMC-00618,Electricity,Wakad,Faulty Streetlight,2024-06-18,Pending,Low
+PMC-00619,Water,Pimpri,Low Pressure,2024-04-30,Resolved,Low
+PMC-00620,Roads,Shivajinagar,Encroachment,2024-08-16,Resolved,High
+PMC-00621,Electricity,Baner,Power Outage,2024-10-12,Resolved,High
+PMC-00622,Garbage,Pimpri,Waste Burning,2024-10-14,Resolved,Medium
+PMC-00623,Garbage,Baner,Garbage Not Collected,2024-04-24,Pending,Low
+PMC-00624,Garbage,Pimpri,Overflowing Bin,2024-08-19,Resolved,Medium
+PMC-00625,Water,Baner,Contaminated Water,2024-10-07,Resolved,Medium
+PMC-00626,Electricity,Kothrud,Faulty Streetlight,2024-07-28,Resolved,Medium
+PMC-00627,Electricity,Yerawada,Voltage Fluctuation,2024-04-20,Resolved,Medium
+PMC-00628,Roads,Shivajinagar,Encroachment,2024-01-24,Pending,High
+PMC-00629,Garbage,Wakad,Waste Burning,2024-09-15,Resolved,Medium
+PMC-00630,Roads,Shivajinagar,Encroachment,2024-10-26,Resolved,Medium
+PMC-00631,Garbage,Kothrud,Waste Burning,2024-03-29,Pending,Low
+PMC-00632,Water,Pimpri,Contaminated Water,2024-09-15,Pending,Low
+PMC-00633,Roads,Chinchwad,Road Damage,2024-05-20,Resolved,Low
+PMC-00634,Water,Koregaon Park,Pipe Leakage,2024-07-30,Resolved,High
+PMC-00635,Garbage,Aundh,Overflowing Bin,2024-12-30,Pending,Medium
+PMC-00636,Water,Kothrud,Contaminated Water,2024-12-17,Resolved,Medium
+PMC-00637,Garbage,Chinchwad,Illegal Dumping,2024-09-14,Resolved,Medium
+PMC-00638,Roads,Viman Nagar,Road Flooding,2024-09-02,Resolved,High
+PMC-00639,Roads,Kondhwa,Road Flooding,2024-05-26,Pending,Low
+PMC-00640,Electricity,Shivajinagar,Voltage Fluctuation,2024-03-15,Resolved,Low
+PMC-00641,Water,Koregaon Park,Contaminated Water,2024-12-15,Resolved,High
+PMC-00642,Water,Viman Nagar,No Water Supply,2024-07-02,Pending,Low
+PMC-00643,Garbage,Viman Nagar,Illegal Dumping,2024-11-27,Resolved,Low
+PMC-00644,Garbage,Koregaon Park,Overflowing Bin,2024-12-20,Pending,High
+PMC-00645,Garbage,Katraj,Overflowing Bin,2024-10-09,Resolved,Medium
+PMC-00646,Water,Magarpatta,Low Pressure,2024-04-25,Pending,Medium
+PMC-00647,Roads,Viman Nagar,Road Flooding,2024-11-04,Resolved,Medium
+PMC-00648,Electricity,Wakad,Power Outage,2024-04-05,Pending,Medium
+PMC-00649,Electricity,Shivajinagar,Transformer Issue,2024-10-11,Resolved,Low
+PMC-00650,Garbage,Shivajinagar,No Bin Installed,2024-12-29,Pending,Low
+PMC-00651,Garbage,Pimpri,Waste Burning,2024-12-04,Resolved,Medium
+PMC-00652,Roads,Shivajinagar,Broken Footpath,2024-09-26,Resolved,Low
+PMC-00653,Electricity,Aundh,Voltage Fluctuation,2024-10-05,Resolved,Low
+PMC-00654,Water,Kothrud,Contaminated Water,2024-06-18,Resolved,Low
+PMC-00655,Garbage,Aundh,Waste Burning,2024-11-28,Resolved,Medium
+PMC-00656,Roads,Kondhwa,Road Flooding,2024-11-14,Resolved,Low
+PMC-00657,Garbage,Baner,Garbage Not Collected,2024-07-16,Resolved,Medium
+PMC-00658,Electricity,Aundh,Transformer Issue,2024-09-20,Pending,Low
+PMC-00659,Electricity,Kondhwa,Faulty Streetlight,2024-06-13,Pending,High
+PMC-00660,Garbage,Aundh,Garbage Not Collected,2024-11-16,Resolved,Medium
+PMC-00661,Garbage,Magarpatta,No Bin Installed,2024-02-23,Resolved,High
+PMC-00662,Garbage,Wakad,Garbage Not Collected,2024-12-17,Resolved,Medium
+PMC-00663,Water,Shivajinagar,No Water Supply,2024-04-01,Pending,Medium
+PMC-00664,Roads,Hadapsar,Broken Footpath,2024-07-27,Resolved,Medium
+PMC-00665,Roads,Shivajinagar,Pothole,2024-09-30,Resolved,Medium
+PMC-00666,Electricity,Viman Nagar,Power Outage,2024-12-24,Pending,Low
+PMC-00667,Roads,Hadapsar,Broken Footpath,2024-11-06,Resolved,Medium
+PMC-00668,Roads,Baner,Pothole,2024-08-30,Resolved,Low
+PMC-00669,Garbage,Koregaon Park,Waste Burning,2024-05-31,Pending,Low
+PMC-00670,Roads,Kondhwa,Broken Footpath,2024-01-06,Resolved,Medium
+PMC-00671,Electricity,Shivajinagar,Illegal Connection,2024-07-20,Pending,High
+PMC-00672,Garbage,Kondhwa,Overflowing Bin,2024-04-18,Resolved,Medium
+PMC-00673,Roads,Kothrud,Road Damage,2024-11-11,Pending,Low
+PMC-00674,Electricity,Koregaon Park,Power Outage,2024-10-08,Resolved,Medium
+PMC-00675,Water,Shivajinagar,No Water Supply,2024-04-11,Pending,Medium
+PMC-00676,Water,Kothrud,Pipe Leakage,2024-02-21,Resolved,Low
+PMC-00677,Electricity,Wakad,Transformer Issue,2024-11-11,Pending,Medium
+PMC-00678,Electricity,Aundh,Transformer Issue,2024-08-07,Resolved,Low
+PMC-00679,Garbage,Chinchwad,No Bin Installed,2024-05-21,Pending,Low
+PMC-00680,Garbage,Magarpatta,No Bin Installed,2024-08-16,Resolved,Low
+PMC-00681,Roads,Kothrud,Road Flooding,2024-02-11,Pending,High
+PMC-00682,Roads,Hadapsar,Pothole,2024-02-08,Pending,High
+PMC-00683,Garbage,Pimpri,Waste Burning,2024-04-18,Pending,Medium
+PMC-00684,Roads,Sinhagad Road,Encroachment,2024-11-30,Pending,Low
+PMC-00685,Water,Viman Nagar,Contaminated Water,2024-03-09,Resolved,Medium
+PMC-00686,Water,Aundh,Pipe Leakage,2024-11-10,Pending,Medium
+PMC-00687,Electricity,Kothrud,Illegal Connection,2024-10-16,Pending,High
+PMC-00688,Roads,Baner,Road Damage,2024-09-06,Resolved,Low
+PMC-00689,Water,Chinchwad,Sewage Overflow,2024-07-03,Resolved,High
+PMC-00690,Electricity,Pimpri,Power Outage,2024-12-26,Pending,Medium
+PMC-00691,Water,Viman Nagar,Sewage Overflow,2024-10-05,Resolved,Low
+PMC-00692,Water,Pimpri,No Water Supply,2024-09-21,Pending,High
+PMC-00693,Water,Koregaon Park,Contaminated Water,2024-09-06,Pending,High
+PMC-00694,Garbage,Wakad,Illegal Dumping,2024-02-09,Resolved,Low
+PMC-00695,Electricity,Kothrud,Illegal Connection,2024-03-01,Pending,Low
+PMC-00696,Water,Shivajinagar,Low Pressure,2024-09-02,Resolved,Low
+PMC-00697,Garbage,Shivajinagar,Garbage Not Collected,2024-03-06,Resolved,Low
+PMC-00698,Roads,Shivajinagar,Road Flooding,2024-03-16,Resolved,Low
+PMC-00699,Electricity,Yerawada,Illegal Connection,2024-10-15,Pending,High
+PMC-00700,Garbage,Yerawada,Illegal Dumping,2024-08-17,Resolved,Medium
+PMC-00701,Roads,Kothrud,Encroachment,2024-11-03,Resolved,Medium
+PMC-00702,Garbage,Pimpri,Waste Burning,2024-05-15,Resolved,Medium
+PMC-00703,Garbage,Pimpri,Garbage Not Collected,2024-04-27,Resolved,Low
+PMC-00704,Electricity,Aundh,Illegal Connection,2024-12-16,Resolved,Low
+PMC-00705,Electricity,Wakad,Illegal Connection,2024-11-03,Resolved,Medium
+PMC-00706,Roads,Shivajinagar,Encroachment,2024-12-03,Resolved,Medium
+PMC-00707,Garbage,Kondhwa,No Bin Installed,2024-09-24,Resolved,High
+PMC-00708,Roads,Yerawada,Encroachment,2024-07-14,Resolved,High
+PMC-00709,Garbage,Pimpri,No Bin Installed,2024-03-09,Resolved,Medium
+PMC-00710,Garbage,Shivajinagar,Waste Burning,2024-10-05,Resolved,Low
+PMC-00711,Roads,Koregaon Park,Road Flooding,2024-09-24,Resolved,Low
+PMC-00712,Roads,Chinchwad,Broken Footpath,2024-07-28,Resolved,Low
+PMC-00713,Roads,Hadapsar,Road Flooding,2024-08-04,Resolved,Medium
+PMC-00714,Garbage,Baner,Illegal Dumping,2024-07-30,Resolved,Medium
+PMC-00715,Electricity,Aundh,Voltage Fluctuation,2024-05-09,Pending,Medium
+PMC-00716,Garbage,Baner,Illegal Dumping,2024-12-03,Resolved,Low
+PMC-00717,Garbage,Yerawada,Garbage Not Collected,2024-04-19,Resolved,Medium
+PMC-00718,Garbage,Pimpri,Garbage Not Collected,2024-03-23,Resolved,Medium
+PMC-00719,Garbage,Koregaon Park,No Bin Installed,2024-11-03,Resolved,Low
+PMC-00720,Water,Shivajinagar,No Water Supply,2024-07-15,Pending,Low
+PMC-00721,Roads,Hadapsar,Road Flooding,2024-01-30,Pending,High
+PMC-00722,Roads,Kothrud,Road Flooding,2024-05-26,Resolved,Medium
+PMC-00723,Roads,Chinchwad,Road Flooding,2024-03-27,Pending,Low
+PMC-00724,Roads,Katraj,Pothole,2024-05-21,Pending,Low
+PMC-00725,Water,Pimpri,Sewage Overflow,2024-01-08,Pending,Low
+PMC-00726,Electricity,Hadapsar,Illegal Connection,2024-10-25,Pending,High
+PMC-00727,Roads,Kothrud,Encroachment,2024-10-21,Resolved,Low
+PMC-00728,Roads,Aundh,Road Flooding,2024-05-30,Resolved,Low
+PMC-00729,Roads,Hadapsar,Road Flooding,2024-10-21,Resolved,Low
+PMC-00730,Water,Wakad,Pipe Leakage,2024-06-22,Pending,Medium
+PMC-00731,Roads,Pimpri,Pothole,2024-09-03,Resolved,Low
+PMC-00732,Roads,Sinhagad Road,Road Damage,2024-06-10,Resolved,Low
+PMC-00733,Roads,Chinchwad,Broken Footpath,2024-05-07,Resolved,Low
+PMC-00734,Garbage,Baner,Waste Burning,2024-04-01,Resolved,Low
+PMC-00735,Garbage,Hadapsar,Illegal Dumping,2024-09-12,Pending,Low
+PMC-00736,Water,Hadapsar,Pipe Leakage,2024-04-13,Pending,High
+PMC-00737,Garbage,Shivajinagar,Garbage Not Collected,2024-12-12,Pending,Medium
+PMC-00738,Electricity,Magarpatta,Power Outage,2024-09-03,Resolved,Low
+PMC-00739,Garbage,Kondhwa,Waste Burning,2024-05-20,Resolved,High
+PMC-00740,Water,Hadapsar,Sewage Overflow,2024-03-06,Resolved,Medium
+PMC-00741,Roads,Aundh,Road Flooding,2024-06-26,Resolved,Medium
+PMC-00742,Electricity,Katraj,Illegal Connection,2024-08-23,Resolved,Low
+PMC-00743,Roads,Baner,Pothole,2024-06-15,Pending,High
+PMC-00744,Water,Hadapsar,Sewage Overflow,2024-06-24,Resolved,Medium
+PMC-00745,Water,Chinchwad,Contaminated Water,2024-07-05,Pending,Low
+PMC-00746,Electricity,Kothrud,Illegal Connection,2024-12-17,Resolved,Low
+PMC-00747,Water,Hadapsar,Low Pressure,2024-07-14,Resolved,High
+PMC-00748,Roads,Shivajinagar,Encroachment,2024-09-12,Resolved,High
+PMC-00749,Roads,Hadapsar,Encroachment,2024-06-02,Pending,High
+PMC-00750,Electricity,Kothrud,Faulty Streetlight,2024-05-10,Resolved,Medium
+PMC-00751,Roads,Baner,Broken Footpath,2024-07-03,Pending,High
+PMC-00752,Electricity,Kothrud,Illegal Connection,2024-04-11,Resolved,Medium
+PMC-00753,Roads,Katraj,Broken Footpath,2024-06-30,Resolved,Medium
+PMC-00754,Garbage,Wakad,Garbage Not Collected,2024-07-14,Resolved,Medium
+PMC-00755,Garbage,Magarpatta,Overflowing Bin,2024-08-03,Pending,Medium
+PMC-00756,Garbage,Shivajinagar,Illegal Dumping,2024-06-24,Resolved,Low
+PMC-00757,Water,Hadapsar,Low Pressure,2024-05-18,Pending,Medium
+PMC-00758,Garbage,Viman Nagar,Waste Burning,2024-08-18,Resolved,Low
+PMC-00759,Electricity,Viman Nagar,Transformer Issue,2024-12-24,Pending,Low
+PMC-00760,Water,Shivajinagar,Low Pressure,2024-10-07,Resolved,Medium
+PMC-00761,Roads,Sinhagad Road,Pothole,2024-05-14,Resolved,Low
+PMC-00762,Garbage,Baner,Illegal Dumping,2024-05-06,Pending,Low
+PMC-00763,Electricity,Aundh,Faulty Streetlight,2024-01-15,Resolved,Low
+PMC-00764,Garbage,Magarpatta,No Bin Installed,2024-10-03,Pending,Medium
+PMC-00765,Electricity,Yerawada,Illegal Connection,2024-03-31,Resolved,Medium
+PMC-00766,Garbage,Magarpatta,No Bin Installed,2024-09-25,Pending,Medium
+PMC-00767,Garbage,Wakad,Illegal Dumping,2024-02-15,Resolved,Low
+PMC-00768,Water,Hadapsar,No Water Supply,2024-09-24,Pending,High
+PMC-00769,Roads,Shivajinagar,Encroachment,2024-09-01,Resolved,Medium
+PMC-00770,Garbage,Pimpri,Garbage Not Collected,2024-10-07,Resolved,Low
+PMC-00771,Roads,Baner,Road Damage,2024-11-26,Resolved,Low
+PMC-00772,Water,Wakad,Pipe Leakage,2024-09-21,Pending,High
+PMC-00773,Roads,Hadapsar,Road Flooding,2024-05-17,Pending,High
+PMC-00774,Water,Pimpri,Sewage Overflow,2024-08-19,Resolved,Medium
+PMC-00775,Electricity,Shivajinagar,Power Outage,2024-09-30,Pending,High
+PMC-00776,Electricity,Wakad,Power Outage,2024-04-29,Resolved,Low
+PMC-00777,Water,Wakad,Low Pressure,2024-07-09,Resolved,Medium
+PMC-00778,Water,Magarpatta,Pipe Leakage,2024-01-29,Resolved,Low
+PMC-00779,Roads,Kothrud,Broken Footpath,2024-07-14,Pending,Low
+PMC-00780,Garbage,Hadapsar,No Bin Installed,2024-05-06,Pending,Low
+PMC-00781,Roads,Viman Nagar,Road Flooding,2024-12-06,Pending,Medium
+PMC-00782,Roads,Hadapsar,Broken Footpath,2024-03-22,Pending,Low
+PMC-00783,Garbage,Aundh,Overflowing Bin,2024-09-03,Pending,Low
+PMC-00784,Garbage,Magarpatta,Illegal Dumping,2024-02-27,Resolved,Low
+PMC-00785,Electricity,Koregaon Park,Illegal Connection,2024-03-02,Resolved,Low
+PMC-00786,Garbage,Pimpri,No Bin Installed,2024-12-18,Resolved,Low
+PMC-00787,Electricity,Kothrud,Power Outage,2024-12-17,Resolved,High
+PMC-00788,Roads,Shivajinagar,Road Damage,2024-12-25,Resolved,Low
+PMC-00789,Roads,Hadapsar,Road Flooding,2024-11-26,Pending,High
+PMC-00790,Electricity,Chinchwad,Transformer Issue,2024-03-09,Resolved,Low
+PMC-00791,Roads,Aundh,Road Flooding,2024-12-22,Resolved,Medium
+PMC-00792,Roads,Hadapsar,Encroachment,2024-05-20,Pending,Medium
+PMC-00793,Garbage,Kothrud,Waste Burning,2024-03-20,Resolved,High
+PMC-00794,Roads,Viman Nagar,Road Flooding,2024-07-13,Pending,High
+PMC-00795,Water,Pimpri,Contaminated Water,2024-02-02,Pending,Medium
+PMC-00796,Water,Aundh,Low Pressure,2024-10-09,Resolved,Low
+PMC-00797,Water,Hadapsar,No Water Supply,2024-09-24,Pending,Low
+PMC-00798,Garbage,Kothrud,Garbage Not Collected,2024-04-13,Resolved,Low
+PMC-00799,Electricity,Pimpri,Voltage Fluctuation,2024-12-02,Resolved,Medium
+PMC-00800,Roads,Shivajinagar,Road Damage,2024-11-06,Pending,Low
+PMC-00801,Garbage,Chinchwad,Garbage Not Collected,2024-08-27,Pending,Low
+PMC-00802,Roads,Yerawada,Encroachment,2024-07-07,Pending,Low
+PMC-00803,Roads,Aundh,Pothole,2024-06-04,Resolved,Low
+PMC-00804,Roads,Shivajinagar,Road Damage,2024-09-29,Resolved,Low
+PMC-00805,Roads,Pimpri,Road Damage,2024-10-12,Pending,Low
+PMC-00806,Electricity,Pimpri,Transformer Issue,2024-12-11,Resolved,Medium
+PMC-00807,Garbage,Kothrud,Illegal Dumping,2024-10-08,Resolved,Low
+PMC-00808,Electricity,Sinhagad Road,Voltage Fluctuation,2024-06-29,Pending,Medium
+PMC-00809,Garbage,Magarpatta,No Bin Installed,2024-11-20,Resolved,Medium
+PMC-00810,Roads,Aundh,Road Damage,2024-07-11,Pending,High
+PMC-00811,Garbage,Wakad,No Bin Installed,2024-01-01,Pending,High
+PMC-00812,Roads,Sinhagad Road,Broken Footpath,2024-01-04,Resolved,Low
+PMC-00813,Garbage,Shivajinagar,Overflowing Bin,2024-10-10,Resolved,Medium
+PMC-00814,Roads,Shivajinagar,Encroachment,2024-07-01,Resolved,Low
+PMC-00815,Garbage,Hadapsar,Overflowing Bin,2024-06-02,Resolved,Low
+PMC-00816,Garbage,Viman Nagar,Overflowing Bin,2024-09-04,Resolved,High
+PMC-00817,Roads,Kondhwa,Road Flooding,2024-11-24,Resolved,Medium
+PMC-00818,Roads,Shivajinagar,Pothole,2024-06-20,Resolved,High
+PMC-00819,Garbage,Magarpatta,Illegal Dumping,2024-11-30,Pending,High
+PMC-00820,Roads,Shivajinagar,Road Flooding,2024-01-22,Resolved,Medium
+PMC-00821,Water,Chinchwad,Pipe Leakage,2024-01-26,Pending,High
+PMC-00822,Garbage,Pimpri,Garbage Not Collected,2024-04-23,Resolved,Medium
+PMC-00823,Electricity,Baner,Voltage Fluctuation,2024-10-19,Pending,Medium
+PMC-00824,Water,Baner,Low Pressure,2024-12-23,Resolved,Low
+PMC-00825,Roads,Wakad,Road Flooding,2024-04-10,Resolved,High
+PMC-00826,Water,Hadapsar,Low Pressure,2024-06-14,Pending,Medium
+PMC-00827,Electricity,Baner,Transformer Issue,2024-06-27,Resolved,Low
+PMC-00828,Roads,Viman Nagar,Road Damage,2024-06-28,Resolved,High
+PMC-00829,Electricity,Shivajinagar,Faulty Streetlight,2024-04-12,Pending,Low
+PMC-00830,Garbage,Shivajinagar,Garbage Not Collected,2024-05-04,Pending,High
+PMC-00831,Garbage,Shivajinagar,Garbage Not Collected,2024-06-05,Resolved,Low
+PMC-00832,Water,Aundh,Pipe Leakage,2024-10-06,Resolved,Low
+PMC-00833,Roads,Viman Nagar,Road Damage,2024-12-21,Pending,Low
+PMC-00834,Roads,Chinchwad,Pothole,2024-05-10,Resolved,Low
+PMC-00835,Garbage,Pimpri,Garbage Not Collected,2024-08-26,Pending,Low
+PMC-00836,Water,Hadapsar,Contaminated Water,2024-02-25,Resolved,High
+PMC-00837,Water,Baner,No Water Supply,2024-06-10,Resolved,Medium
+PMC-00838,Electricity,Kothrud,Voltage Fluctuation,2024-10-14,Pending,Low
+PMC-00839,Water,Aundh,Contaminated Water,2024-09-07,Resolved,Low
+PMC-00840,Water,Baner,Contaminated Water,2024-04-30,Pending,High
+PMC-00841,Electricity,Hadapsar,Voltage Fluctuation,2024-01-16,Pending,High
+PMC-00842,Water,Baner,Pipe Leakage,2024-02-14,Pending,Medium
+PMC-00843,Roads,Magarpatta,Road Damage,2024-08-01,Resolved,Low
+PMC-00844,Garbage,Kondhwa,Overflowing Bin,2024-08-17,Resolved,Low
+PMC-00845,Electricity,Aundh,Faulty Streetlight,2024-03-11,Resolved,Medium
+PMC-00846,Roads,Kothrud,Road Damage,2024-12-01,Pending,High
+PMC-00847,Roads,Yerawada,Pothole,2024-04-04,Resolved,High
+PMC-00848,Garbage,Kondhwa,No Bin Installed,2024-07-29,Resolved,Medium
+PMC-00849,Garbage,Pimpri,Overflowing Bin,2024-03-18,Pending,Low
+PMC-00850,Electricity,Viman Nagar,Illegal Connection,2024-11-11,Resolved,Medium
+PMC-00851,Water,Hadapsar,No Water Supply,2024-07-02,Resolved,Medium
+PMC-00852,Electricity,Magarpatta,Voltage Fluctuation,2024-12-30,Pending,Low
+PMC-00853,Water,Wakad,Pipe Leakage,2024-04-08,Resolved,Low
+PMC-00854,Garbage,Kondhwa,No Bin Installed,2024-04-23,Pending,High
+PMC-00855,Electricity,Kondhwa,Voltage Fluctuation,2024-11-11,Resolved,Low
+PMC-00856,Roads,Hadapsar,Encroachment,2024-01-22,Resolved,High
+PMC-00857,Water,Yerawada,Sewage Overflow,2024-10-31,Resolved,Medium
+PMC-00858,Roads,Shivajinagar,Pothole,2024-08-19,Resolved,High
+PMC-00859,Water,Aundh,No Water Supply,2024-10-12,Resolved,Medium
+PMC-00860,Garbage,Kothrud,No Bin Installed,2024-07-22,Pending,Medium
+PMC-00861,Water,Kothrud,Contaminated Water,2024-11-09,Pending,Medium
+PMC-00862,Garbage,Wakad,No Bin Installed,2024-02-16,Pending,Low
+PMC-00863,Garbage,Yerawada,Waste Burning,2024-03-10,Resolved,Low
+PMC-00864,Electricity,Wakad,Faulty Streetlight,2024-08-20,Resolved,Low
+PMC-00865,Roads,Chinchwad,Road Damage,2024-03-04,Resolved,Medium
+PMC-00866,Roads,Shivajinagar,Encroachment,2024-09-18,Resolved,Low
+PMC-00867,Roads,Shivajinagar,Road Damage,2024-06-20,Resolved,Medium
+PMC-00868,Electricity,Magarpatta,Faulty Streetlight,2024-12-30,Resolved,Low
+PMC-00869,Garbage,Yerawada,Overflowing Bin,2024-11-16,Resolved,High
+PMC-00870,Electricity,Viman Nagar,Power Outage,2024-08-22,Resolved,Medium
+PMC-00871,Garbage,Pimpri,No Bin Installed,2024-05-01,Resolved,Medium
+PMC-00872,Roads,Wakad,Road Flooding,2024-11-03,Pending,High
+PMC-00873,Roads,Koregaon Park,Road Damage,2024-01-26,Resolved,Low
+PMC-00874,Water,Kothrud,No Water Supply,2024-12-07,Resolved,Medium
+PMC-00875,Water,Shivajinagar,No Water Supply,2024-08-01,Pending,Low
+PMC-00876,Water,Chinchwad,Sewage Overflow,2024-10-20,Pending,Low
+PMC-00877,Roads,Pimpri,Pothole,2024-02-17,Pending,Low
+PMC-00878,Garbage,Koregaon Park,No Bin Installed,2024-10-08,Resolved,Medium
+PMC-00879,Electricity,Magarpatta,Transformer Issue,2024-09-26,Resolved,Low
+PMC-00880,Water,Shivajinagar,Sewage Overflow,2024-11-18,Resolved,Low
+PMC-00881,Garbage,Pimpri,Overflowing Bin,2024-08-06,Resolved,Low
+PMC-00882,Roads,Sinhagad Road,Broken Footpath,2024-03-07,Resolved,Medium
+PMC-00883,Garbage,Wakad,Illegal Dumping,2024-11-08,Resolved,Low
+PMC-00884,Electricity,Shivajinagar,Voltage Fluctuation,2024-11-16,Pending,Medium
+PMC-00885,Water,Pimpri,Low Pressure,2024-07-30,Resolved,Low
+PMC-00886,Garbage,Kothrud,Illegal Dumping,2024-12-19,Resolved,Medium
+PMC-00887,Water,Aundh,Contaminated Water,2024-01-04,Resolved,Low
+PMC-00888,Water,Aundh,No Water Supply,2024-03-30,Resolved,High
+PMC-00889,Roads,Wakad,Pothole,2024-11-26,Resolved,Low
+PMC-00890,Roads,Magarpatta,Broken Footpath,2024-08-24,Pending,Low
+PMC-00891,Garbage,Magarpatta,Overflowing Bin,2024-10-16,Pending,Low
+PMC-00892,Roads,Kothrud,Broken Footpath,2024-06-30,Resolved,Low
+PMC-00893,Garbage,Baner,No Bin Installed,2024-11-16,Resolved,Low
+PMC-00894,Roads,Kothrud,Pothole,2024-06-06,Pending,Low
+PMC-00895,Electricity,Baner,Voltage Fluctuation,2024-05-01,Pending,High
+PMC-00896,Roads,Kothrud,Broken Footpath,2024-01-20,Pending,High
+PMC-00897,Electricity,Wakad,Illegal Connection,2024-03-19,Resolved,High
+PMC-00898,Roads,Viman Nagar,Road Damage,2024-02-20,Pending,High
+PMC-00899,Electricity,Viman Nagar,Voltage Fluctuation,2024-07-17,Pending,Medium
+PMC-00900,Electricity,Yerawada,Illegal Connection,2024-02-14,Pending,High
+PMC-00901,Garbage,Viman Nagar,Garbage Not Collected,2024-10-22,Pending,Medium
+PMC-00902,Water,Kothrud,Contaminated Water,2024-05-21,Resolved,Medium
+PMC-00903,Roads,Hadapsar,Road Damage,2024-05-20,Resolved,High
+PMC-00904,Electricity,Aundh,Illegal Connection,2024-06-12,Resolved,High
+PMC-00905,Roads,Kothrud,Broken Footpath,2024-11-09,Pending,Medium
+PMC-00906,Electricity,Shivajinagar,Power Outage,2024-02-24,Resolved,Low
+PMC-00907,Water,Chinchwad,Sewage Overflow,2024-11-18,Pending,Medium
+PMC-00908,Roads,Hadapsar,Road Damage,2024-12-31,Pending,High
+PMC-00909,Garbage,Viman Nagar,Waste Burning,2024-03-08,Resolved,High
+PMC-00910,Electricity,Hadapsar,Voltage Fluctuation,2024-08-28,Resolved,Low
+PMC-00911,Garbage,Pimpri,Overflowing Bin,2024-07-19,Pending,High
+PMC-00912,Garbage,Hadapsar,No Bin Installed,2024-01-16,Resolved,Low
+PMC-00913,Roads,Magarpatta,Broken Footpath,2024-06-27,Resolved,Low
+PMC-00914,Electricity,Koregaon Park,Power Outage,2024-06-15,Resolved,Low
+PMC-00915,Water,Wakad,Sewage Overflow,2024-07-30,Resolved,Low
+PMC-00916,Electricity,Wakad,Power Outage,2024-06-23,Resolved,Medium
+PMC-00917,Roads,Katraj,Road Flooding,2024-06-24,Resolved,Low
+PMC-00918,Roads,Shivajinagar,Road Flooding,2024-09-06,Resolved,Medium
+PMC-00919,Water,Shivajinagar,Low Pressure,2024-03-31,Resolved,Low
+PMC-00920,Roads,Chinchwad,Road Flooding,2024-07-13,Resolved,Medium
+PMC-00921,Electricity,Kothrud,Faulty Streetlight,2024-10-24,Pending,Medium
+PMC-00922,Electricity,Kothrud,Faulty Streetlight,2024-08-19,Resolved,Low
+PMC-00923,Roads,Kothrud,Broken Footpath,2024-06-02,Pending,High
+PMC-00924,Garbage,Wakad,Overflowing Bin,2024-02-15,Resolved,Medium
+PMC-00925,Roads,Magarpatta,Broken Footpath,2024-02-01,Resolved,Medium
+PMC-00926,Electricity,Chinchwad,Transformer Issue,2024-02-26,Pending,High
+PMC-00927,Roads,Baner,Broken Footpath,2024-12-30,Resolved,Low
+PMC-00928,Roads,Chinchwad,Encroachment,2024-03-12,Resolved,Low
+PMC-00929,Garbage,Magarpatta,Illegal Dumping,2024-05-27,Pending,Medium
+PMC-00930,Electricity,Shivajinagar,Power Outage,2024-03-14,Pending,Medium
+PMC-00931,Roads,Sinhagad Road,Pothole,2024-03-11,Pending,Low
+PMC-00932,Roads,Koregaon Park,Road Flooding,2024-08-05,Pending,Medium
+PMC-00933,Roads,Koregaon Park,Encroachment,2024-06-30,Resolved,Low
+PMC-00934,Electricity,Wakad,Faulty Streetlight,2024-12-30,Resolved,Low
+PMC-00935,Roads,Baner,Pothole,2024-10-17,Resolved,Low
+PMC-00936,Roads,Yerawada,Pothole,2024-03-13,Pending,Medium
+PMC-00937,Garbage,Viman Nagar,Overflowing Bin,2024-08-26,Resolved,Medium
+PMC-00938,Roads,Hadapsar,Pothole,2024-12-16,Pending,Medium
+PMC-00939,Water,Shivajinagar,Contaminated Water,2024-09-30,Pending,Medium
+PMC-00940,Roads,Wakad,Broken Footpath,2024-08-03,Pending,High
+PMC-00941,Electricity,Chinchwad,Illegal Connection,2024-06-04,Pending,Medium
+PMC-00942,Electricity,Wakad,Faulty Streetlight,2024-10-20,Resolved,High
+PMC-00943,Roads,Hadapsar,Pothole,2024-03-05,Pending,High
+PMC-00944,Electricity,Hadapsar,Transformer Issue,2024-01-08,Pending,Medium
+PMC-00945,Garbage,Viman Nagar,No Bin Installed,2024-07-08,Pending,Low
+PMC-00946,Roads,Wakad,Road Flooding,2024-01-17,Resolved,Low
+PMC-00947,Electricity,Yerawada,Faulty Streetlight,2024-09-10,Pending,Low
+PMC-00948,Water,Chinchwad,Pipe Leakage,2024-04-17,Pending,High
+PMC-00949,Water,Koregaon Park,No Water Supply,2024-03-26,Resolved,Medium
+PMC-00950,Roads,Yerawada,Road Flooding,2024-04-29,Resolved,Medium
+PMC-00951,Roads,Kothrud,Encroachment,2024-01-07,Resolved,Medium
+PMC-00952,Water,Hadapsar,Sewage Overflow,2024-12-15,Pending,Low
+PMC-00953,Roads,Baner,Encroachment,2024-11-08,Pending,High
+PMC-00954,Water,Shivajinagar,Sewage Overflow,2024-07-19,Resolved,Medium
+PMC-00955,Water,Chinchwad,Pipe Leakage,2024-09-23,Resolved,Medium
+PMC-00956,Electricity,Aundh,Power Outage,2024-02-04,Resolved,Low
+PMC-00957,Electricity,Wakad,Faulty Streetlight,2024-05-25,Resolved,Low
+PMC-00958,Roads,Shivajinagar,Road Flooding,2024-12-02,Pending,Low
+PMC-00959,Roads,Kothrud,Pothole,2024-02-14,Pending,Low
+PMC-00960,Roads,Kondhwa,Road Flooding,2024-04-04,Pending,Medium
+PMC-00961,Water,Wakad,No Water Supply,2024-11-23,Resolved,High
+PMC-00962,Roads,Chinchwad,Broken Footpath,2024-05-11,Resolved,Low
+PMC-00963,Garbage,Baner,Overflowing Bin,2024-01-31,Pending,High
+PMC-00964,Electricity,Katraj,Faulty Streetlight,2024-11-08,Resolved,Medium
+PMC-00965,Electricity,Aundh,Voltage Fluctuation,2024-04-21,Resolved,Low
+PMC-00966,Roads,Hadapsar,Pothole,2024-02-07,Resolved,Medium
+PMC-00967,Garbage,Shivajinagar,No Bin Installed,2024-03-17,Pending,Low
+PMC-00968,Electricity,Baner,Faulty Streetlight,2024-12-24,Resolved,Low
+PMC-00969,Electricity,Chinchwad,Voltage Fluctuation,2024-09-01,Resolved,High
+PMC-00970,Garbage,Aundh,Garbage Not Collected,2024-07-15,Pending,High
+PMC-00971,Roads,Yerawada,Broken Footpath,2024-06-19,Pending,Low
+PMC-00972,Roads,Yerawada,Pothole,2024-07-06,Pending,High
+PMC-00973,Roads,Viman Nagar,Road Damage,2024-03-31,Resolved,High
+PMC-00974,Water,Baner,No Water Supply,2024-11-18,Pending,Medium
+PMC-00975,Garbage,Wakad,Illegal Dumping,2024-03-12,Resolved,Low
+PMC-00976,Garbage,Hadapsar,No Bin Installed,2024-02-02,Pending,Medium
+PMC-00977,Roads,Yerawada,Encroachment,2024-01-09,Resolved,Low
+PMC-00978,Garbage,Shivajinagar,Garbage Not Collected,2024-04-18,Pending,Medium
+PMC-00979,Roads,Chinchwad,Road Flooding,2024-03-17,Pending,Low
+PMC-00980,Electricity,Viman Nagar,Voltage Fluctuation,2024-11-30,Resolved,High
+PMC-00981,Water,Pimpri,No Water Supply,2024-03-29,Pending,High
+PMC-00982,Electricity,Pimpri,Illegal Connection,2024-02-02,Pending,Low
+PMC-00983,Roads,Koregaon Park,Road Damage,2024-02-02,Pending,Low
+PMC-00984,Garbage,Katraj,No Bin Installed,2024-06-15,Resolved,Medium
+PMC-00985,Roads,Hadapsar,Road Damage,2024-01-24,Resolved,Low
+PMC-00986,Electricity,Kothrud,Voltage Fluctuation,2024-03-27,Pending,Medium
+PMC-00987,Roads,Kondhwa,Pothole,2024-03-09,Resolved,High
+PMC-00988,Garbage,Shivajinagar,No Bin Installed,2024-02-11,Resolved,Low
+PMC-00989,Electricity,Chinchwad,Transformer Issue,2024-08-01,Pending,Medium
+PMC-00990,Roads,Kothrud,Road Damage,2024-11-23,Resolved,Medium
+PMC-00991,Water,Kothrud,No Water Supply,2024-11-01,Resolved,Medium
+PMC-00992,Garbage,Pimpri,Overflowing Bin,2024-06-27,Resolved,Medium
+PMC-00993,Electricity,Katraj,Power Outage,2024-11-12,Resolved,Medium
+PMC-00994,Roads,Kothrud,Road Damage,2024-05-21,Resolved,Low
+PMC-00995,Electricity,Magarpatta,Voltage Fluctuation,2024-09-11,Resolved,Medium
+PMC-00996,Electricity,Pimpri,Transformer Issue,2024-04-17,Resolved,Low
+PMC-00997,Garbage,Viman Nagar,Garbage Not Collected,2024-02-23,Pending,High
+PMC-00998,Garbage,Wakad,Garbage Not Collected,2024-02-06,Pending,Medium
+PMC-00999,Roads,Hadapsar,Road Damage,2024-12-12,Pending,Low
+PMC-01000,Electricity,Hadapsar,Faulty Streetlight,2024-07-30,Pending,Low
+PMC-01001,Water,Wakad,Low Pressure,2024-01-28,Pending,Low
+PMC-01002,Garbage,Wakad,No Bin Installed,2024-07-10,Resolved,Medium
+PMC-01003,Roads,Katraj,Road Damage,2024-06-20,Resolved,Medium
+PMC-01004,Electricity,Kothrud,Voltage Fluctuation,2024-08-22,Resolved,Medium
+PMC-01005,Water,Hadapsar,Pipe Leakage,2024-11-22,Pending,High
+PMC-01006,Roads,Hadapsar,Encroachment,2024-09-24,Resolved,High
+PMC-01007,Garbage,Hadapsar,No Bin Installed,2024-05-06,Resolved,Low
+PMC-01008,Water,Kondhwa,Pipe Leakage,2024-10-20,Pending,Low
+PMC-01009,Electricity,Sinhagad Road,Illegal Connection,2024-01-18,Resolved,Low
+PMC-01010,Garbage,Chinchwad,Garbage Not Collected,2024-08-19,Resolved,Low
+PMC-01011,Garbage,Chinchwad,No Bin Installed,2024-04-21,Resolved,Low
+PMC-01012,Roads,Shivajinagar,Encroachment,2024-12-08,Resolved,Medium
+PMC-01013,Garbage,Viman Nagar,Garbage Not Collected,2024-08-20,Resolved,Low
+PMC-01014,Roads,Kothrud,Broken Footpath,2024-11-16,Resolved,Medium
+PMC-01015,Garbage,Shivajinagar,Overflowing Bin,2024-09-28,Resolved,Low
+PMC-01016,Water,Yerawada,Sewage Overflow,2024-10-21,Pending,Medium
+PMC-01017,Electricity,Kondhwa,Power Outage,2024-09-20,Pending,Medium
+PMC-01018,Garbage,Shivajinagar,Overflowing Bin,2024-08-26,Resolved,Low
+PMC-01019,Electricity,Aundh,Power Outage,2024-10-14,Pending,Low
+PMC-01020,Garbage,Hadapsar,Garbage Not Collected,2024-11-28,Resolved,High
+PMC-01021,Garbage,Kothrud,Illegal Dumping,2024-06-13,Resolved,Low
+PMC-01022,Roads,Hadapsar,Pothole,2024-07-09,Resolved,Medium
+PMC-01023,Roads,Kothrud,Road Flooding,2024-12-13,Pending,High
+PMC-01024,Water,Chinchwad,No Water Supply,2024-04-06,Pending,Medium
+PMC-01025,Electricity,Kondhwa,Transformer Issue,2024-02-09,Resolved,Low
+PMC-01026,Roads,Wakad,Road Damage,2024-09-23,Pending,Low
+PMC-01027,Water,Chinchwad,Pipe Leakage,2024-08-30,Resolved,Low
+PMC-01028,Roads,Hadapsar,Pothole,2024-01-12,Pending,Low
+PMC-01029,Garbage,Pimpri,No Bin Installed,2024-10-23,Resolved,Medium
+PMC-01030,Water,Pimpri,Sewage Overflow,2024-10-07,Resolved,Low
+PMC-01031,Electricity,Koregaon Park,Faulty Streetlight,2024-05-13,Resolved,Low
+PMC-01032,Water,Magarpatta,Pipe Leakage,2024-06-29,Resolved,High
+PMC-01033,Electricity,Aundh,Faulty Streetlight,2024-03-30,Pending,Medium
+PMC-01034,Roads,Kothrud,Road Damage,2024-02-29,Resolved,Low
+PMC-01035,Electricity,Hadapsar,Faulty Streetlight,2024-04-15,Resolved,Low
+PMC-01036,Water,Baner,Contaminated Water,2024-08-17,Resolved,Low
+PMC-01037,Water,Kondhwa,Low Pressure,2024-09-12,Pending,High
+PMC-01038,Electricity,Katraj,Illegal Connection,2024-09-16,Resolved,Medium
+PMC-01039,Roads,Hadapsar,Road Flooding,2024-12-07,Resolved,Medium
+PMC-01040,Garbage,Wakad,Garbage Not Collected,2024-09-02,Pending,Low
+PMC-01041,Roads,Hadapsar,Encroachment,2024-11-12,Pending,Low
+PMC-01042,Electricity,Shivajinagar,Faulty Streetlight,2024-10-25,Resolved,Medium
+PMC-01043,Garbage,Kothrud,Garbage Not Collected,2024-10-02,Pending,Medium
+PMC-01044,Garbage,Katraj,No Bin Installed,2024-04-09,Resolved,Medium
+PMC-01045,Roads,Shivajinagar,Broken Footpath,2024-07-22,Pending,High
+PMC-01046,Water,Hadapsar,Contaminated Water,2024-06-06,Pending,High
+PMC-01047,Garbage,Wakad,No Bin Installed,2024-08-14,Resolved,High
+PMC-01048,Roads,Kondhwa,Road Damage,2024-10-27,Resolved,Low
+PMC-01049,Water,Katraj,Sewage Overflow,2024-06-20,Resolved,High
+PMC-01050,Electricity,Baner,Transformer Issue,2024-07-31,Resolved,Medium
+PMC-01051,Roads,Kondhwa,Road Damage,2024-04-05,Pending,Low
+PMC-01052,Roads,Koregaon Park,Broken Footpath,2024-10-26,Resolved,Medium
+PMC-01053,Roads,Shivajinagar,Pothole,2024-03-19,Resolved,High
+PMC-01054,Roads,Chinchwad,Broken Footpath,2024-08-01,Resolved,High
+PMC-01055,Electricity,Viman Nagar,Voltage Fluctuation,2024-02-04,Resolved,Low
+PMC-01056,Roads,Wakad,Broken Footpath,2024-11-17,Pending,High
+PMC-01057,Water,Viman Nagar,No Water Supply,2024-05-12,Resolved,Low
+PMC-01058,Water,Magarpatta,Pipe Leakage,2024-07-01,Resolved,Low
+PMC-01059,Water,Kondhwa,Contaminated Water,2024-01-25,Resolved,Medium
+PMC-01060,Garbage,Aundh,Illegal Dumping,2024-02-18,Resolved,Low
+PMC-01061,Water,Hadapsar,Contaminated Water,2024-05-18,Pending,Medium
+PMC-01062,Electricity,Pimpri,Faulty Streetlight,2024-01-07,Resolved,Low
+PMC-01063,Garbage,Baner,Illegal Dumping,2024-02-22,Resolved,Medium
+PMC-01064,Garbage,Koregaon Park,Waste Burning,2024-11-10,Pending,High
+PMC-01065,Roads,Chinchwad,Pothole,2024-08-01,Resolved,Low
+PMC-01066,Garbage,Kondhwa,No Bin Installed,2024-06-27,Resolved,Low
+PMC-01067,Garbage,Kondhwa,Waste Burning,2024-09-24,Pending,Low
+PMC-01068,Roads,Shivajinagar,Pothole,2024-04-23,Resolved,Medium
+PMC-01069,Roads,Hadapsar,Road Damage,2024-03-07,Pending,Low
+PMC-01070,Garbage,Shivajinagar,Garbage Not Collected,2024-09-04,Pending,Low
+PMC-01071,Electricity,Koregaon Park,Illegal Connection,2024-10-30,Resolved,Low
+PMC-01072,Water,Shivajinagar,No Water Supply,2024-02-19,Pending,High
+PMC-01073,Garbage,Kothrud,Overflowing Bin,2024-01-15,Resolved,High
+PMC-01074,Garbage,Baner,Illegal Dumping,2024-09-13,Pending,Medium
+PMC-01075,Roads,Shivajinagar,Road Flooding,2024-01-08,Resolved,Medium
+PMC-01076,Garbage,Kothrud,Waste Burning,2024-01-03,Pending,Low
+PMC-01077,Water,Aundh,Low Pressure,2024-07-06,Pending,Low
+PMC-01078,Roads,Shivajinagar,Broken Footpath,2024-07-13,Resolved,Medium
+PMC-01079,Water,Viman Nagar,Contaminated Water,2024-03-04,Resolved,Medium
+PMC-01080,Roads,Baner,Broken Footpath,2024-10-12,Pending,Low
+PMC-01081,Roads,Baner,Encroachment,2024-11-03,Pending,Medium
+PMC-01082,Garbage,Hadapsar,No Bin Installed,2024-05-28,Pending,Low
+PMC-01083,Garbage,Kondhwa,No Bin Installed,2024-12-13,Resolved,Low
+PMC-01084,Roads,Chinchwad,Encroachment,2024-08-12,Resolved,Medium
+PMC-01085,Electricity,Baner,Illegal Connection,2024-02-22,Pending,High
+PMC-01086,Water,Kothrud,Pipe Leakage,2024-10-31,Pending,Low
+PMC-01087,Water,Wakad,Low Pressure,2024-05-22,Pending,Medium
+PMC-01088,Roads,Viman Nagar,Encroachment,2024-07-01,Resolved,Medium
+PMC-01089,Water,Wakad,Contaminated Water,2024-03-16,Pending,Low
+PMC-01090,Water,Wakad,Pipe Leakage,2024-01-16,Resolved,Low
+PMC-01091,Electricity,Chinchwad,Faulty Streetlight,2024-07-14,Resolved,Low
+PMC-01092,Water,Pimpri,No Water Supply,2024-12-04,Pending,Medium
+PMC-01093,Garbage,Kothrud,No Bin Installed,2024-09-08,Resolved,Medium
+PMC-01094,Garbage,Aundh,Garbage Not Collected,2024-01-17,Pending,High
+PMC-01095,Roads,Magarpatta,Encroachment,2024-08-23,Resolved,Low
+PMC-01096,Roads,Viman Nagar,Road Damage,2024-09-08,Resolved,Low
+PMC-01097,Water,Viman Nagar,Sewage Overflow,2024-12-11,Resolved,Medium
+PMC-01098,Roads,Wakad,Road Flooding,2024-03-21,Resolved,Low
+PMC-01099,Roads,Katraj,Road Flooding,2024-12-12,Pending,High
+PMC-01100,Electricity,Shivajinagar,Transformer Issue,2024-06-27,Pending,Medium
+PMC-01101,Garbage,Pimpri,No Bin Installed,2024-02-19,Resolved,High
+PMC-01102,Electricity,Hadapsar,Faulty Streetlight,2024-11-27,Resolved,Low
+PMC-01103,Roads,Magarpatta,Pothole,2024-06-21,Resolved,Medium
+PMC-01104,Electricity,Chinchwad,Voltage Fluctuation,2024-10-17,Resolved,Low
+PMC-01105,Electricity,Wakad,Power Outage,2024-06-11,Resolved,Low
+PMC-01106,Roads,Koregaon Park,Pothole,2024-12-19,Pending,Low
+PMC-01107,Roads,Viman Nagar,Broken Footpath,2024-03-26,Resolved,Low
+PMC-01108,Roads,Wakad,Pothole,2024-10-01,Resolved,Low
+PMC-01109,Water,Pimpri,Pipe Leakage,2024-11-15,Pending,Low
+PMC-01110,Garbage,Shivajinagar,Overflowing Bin,2024-05-19,Resolved,High
+PMC-01111,Water,Koregaon Park,Contaminated Water,2024-09-15,Pending,Low
+PMC-01112,Roads,Kothrud,Encroachment,2024-05-08,Pending,Medium
+PMC-01113,Garbage,Kothrud,Garbage Not Collected,2024-11-17,Pending,High
+PMC-01114,Water,Yerawada,Low Pressure,2024-05-17,Pending,Medium
+PMC-01115,Roads,Viman Nagar,Encroachment,2024-10-16,Pending,Low
+PMC-01116,Water,Wakad,Pipe Leakage,2024-03-18,Pending,Medium
+PMC-01117,Garbage,Baner,Garbage Not Collected,2024-11-20,Resolved,Low
+PMC-01118,Garbage,Pimpri,Overflowing Bin,2024-12-17,Resolved,Low
+PMC-01119,Electricity,Kothrud,Faulty Streetlight,2024-06-07,Resolved,Medium
+PMC-01120,Roads,Pimpri,Pothole,2024-04-13,Resolved,Low
+PMC-01121,Water,Koregaon Park,Sewage Overflow,2024-03-31,Pending,Low
+PMC-01122,Garbage,Koregaon Park,Garbage Not Collected,2024-02-12,Resolved,Low
+PMC-01123,Electricity,Yerawada,Transformer Issue,2024-12-09,Pending,Low
+PMC-01124,Garbage,Viman Nagar,Illegal Dumping,2024-04-30,Resolved,Medium
+PMC-01125,Garbage,Aundh,Waste Burning,2024-09-25,Pending,High
+PMC-01126,Electricity,Koregaon Park,Transformer Issue,2024-10-26,Pending,High
+PMC-01127,Garbage,Kothrud,Garbage Not Collected,2024-03-30,Resolved,Low
+PMC-01128,Water,Magarpatta,No Water Supply,2024-09-08,Resolved,Medium
+PMC-01129,Electricity,Aundh,Voltage Fluctuation,2024-12-15,Resolved,Low
+PMC-01130,Garbage,Kothrud,No Bin Installed,2024-07-07,Pending,Low
+PMC-01131,Garbage,Pimpri,Garbage Not Collected,2024-12-19,Pending,Medium
+PMC-01132,Water,Baner,Contaminated Water,2024-12-16,Resolved,High
+PMC-01133,Water,Kondhwa,Low Pressure,2024-05-10,Resolved,High
+PMC-01134,Water,Magarpatta,Pipe Leakage,2024-08-12,Pending,High
+PMC-01135,Water,Shivajinagar,No Water Supply,2024-09-08,Resolved,Low
+PMC-01136,Garbage,Chinchwad,Garbage Not Collected,2024-03-23,Pending,Medium
+PMC-01137,Water,Pimpri,Sewage Overflow,2024-06-16,Resolved,Low
+PMC-01138,Electricity,Pimpri,Voltage Fluctuation,2024-11-24,Resolved,Low
+PMC-01139,Roads,Hadapsar,Pothole,2024-02-26,Resolved,Medium
+PMC-01140,Garbage,Magarpatta,Illegal Dumping,2024-10-31,Pending,Medium
+PMC-01141,Water,Wakad,Pipe Leakage,2024-05-13,Resolved,Medium
+PMC-01142,Water,Hadapsar,No Water Supply,2024-07-31,Resolved,Low
+PMC-01143,Water,Magarpatta,Sewage Overflow,2024-04-24,Resolved,Low
+PMC-01144,Roads,Pimpri,Road Damage,2024-02-15,Pending,Low
+PMC-01145,Roads,Kothrud,Encroachment,2024-11-12,Resolved,Low
+PMC-01146,Electricity,Baner,Illegal Connection,2024-03-01,Resolved,Medium
+PMC-01147,Garbage,Kondhwa,No Bin Installed,2024-03-01,Resolved,Low
+PMC-01148,Garbage,Koregaon Park,Overflowing Bin,2024-05-27,Pending,Low
+PMC-01149,Roads,Kothrud,Road Damage,2024-05-24,Pending,Low
+PMC-01150,Electricity,Koregaon Park,Power Outage,2024-05-28,Pending,Low
+PMC-01151,Roads,Hadapsar,Road Flooding,2024-12-16,Pending,Low
+PMC-01152,Roads,Magarpatta,Encroachment,2024-12-17,Resolved,Low
+PMC-01153,Roads,Pimpri,Pothole,2024-02-18,Resolved,Low
+PMC-01154,Garbage,Wakad,Overflowing Bin,2024-11-06,Pending,High
+PMC-01155,Garbage,Shivajinagar,Overflowing Bin,2024-09-15,Resolved,Low
+PMC-01156,Water,Baner,Sewage Overflow,2024-01-22,Resolved,Low
+PMC-01157,Roads,Yerawada,Encroachment,2024-03-08,Resolved,Medium
+PMC-01158,Roads,Hadapsar,Broken Footpath,2024-01-23,Pending,Medium
+PMC-01159,Garbage,Hadapsar,Overflowing Bin,2024-08-08,Resolved,High
+PMC-01160,Garbage,Hadapsar,Overflowing Bin,2024-08-11,Pending,Low
+PMC-01161,Garbage,Viman Nagar,Illegal Dumping,2024-10-11,Pending,Medium
+PMC-01162,Garbage,Shivajinagar,Illegal Dumping,2024-01-28,Resolved,Low
+PMC-01163,Water,Chinchwad,Low Pressure,2024-02-29,Pending,High
+PMC-01164,Water,Chinchwad,Low Pressure,2024-08-22,Resolved,High
+PMC-01165,Electricity,Shivajinagar,Transformer Issue,2024-04-02,Pending,Medium
+PMC-01166,Garbage,Aundh,Waste Burning,2024-04-18,Resolved,High
+PMC-01167,Roads,Baner,Pothole,2024-05-06,Pending,Medium
+PMC-01168,Garbage,Shivajinagar,Garbage Not Collected,2024-07-20,Pending,High
+PMC-01169,Water,Shivajinagar,Low Pressure,2024-12-28,Pending,Medium
+PMC-01170,Garbage,Pimpri,Garbage Not Collected,2024-06-17,Pending,Medium
+PMC-01171,Garbage,Hadapsar,Waste Burning,2024-03-07,Resolved,Low
+PMC-01172,Roads,Hadapsar,Pothole,2024-02-06,Resolved,Medium
+PMC-01173,Electricity,Hadapsar,Faulty Streetlight,2024-07-23,Pending,High
+PMC-01174,Garbage,Hadapsar,Illegal Dumping,2024-03-02,Resolved,High
+PMC-01175,Garbage,Kondhwa,Waste Burning,2024-03-08,Resolved,Low
+PMC-01176,Water,Kothrud,Low Pressure,2024-07-17,Resolved,Medium
+PMC-01177,Roads,Viman Nagar,Broken Footpath,2024-11-10,Resolved,Medium
+PMC-01178,Electricity,Aundh,Voltage Fluctuation,2024-12-12,Resolved,Medium
+PMC-01179,Electricity,Wakad,Illegal Connection,2024-02-12,Resolved,Low
+PMC-01180,Garbage,Wakad,Illegal Dumping,2024-03-06,Pending,Low
+PMC-01181,Water,Wakad,Sewage Overflow,2024-01-25,Resolved,High
+PMC-01182,Roads,Baner,Encroachment,2024-12-04,Pending,High
+PMC-01183,Roads,Viman Nagar,Pothole,2024-02-28,Pending,Medium
+PMC-01184,Garbage,Magarpatta,Garbage Not Collected,2024-02-12,Resolved,Medium
+PMC-01185,Water,Viman Nagar,Low Pressure,2024-11-15,Pending,Low
+PMC-01186,Garbage,Koregaon Park,Illegal Dumping,2024-04-04,Pending,High
+PMC-01187,Roads,Wakad,Pothole,2024-01-03,Resolved,Low
+PMC-01188,Roads,Wakad,Encroachment,2024-12-02,Pending,Medium
+PMC-01189,Roads,Pimpri,Road Flooding,2024-07-03,Pending,High
+PMC-01190,Garbage,Shivajinagar,Illegal Dumping,2024-01-08,Resolved,High
+PMC-01191,Electricity,Shivajinagar,Voltage Fluctuation,2024-11-28,Resolved,Low
+PMC-01192,Garbage,Magarpatta,Waste Burning,2024-04-07,Resolved,Medium
+PMC-01193,Electricity,Wakad,Power Outage,2024-03-26,Pending,Medium
+PMC-01194,Roads,Wakad,Pothole,2024-08-18,Resolved,Low
+PMC-01195,Roads,Magarpatta,Pothole,2024-06-19,Resolved,Medium
+PMC-01196,Roads,Katraj,Encroachment,2024-10-23,Resolved,Medium
+PMC-01197,Water,Wakad,Low Pressure,2024-09-19,Resolved,Medium
+PMC-01198,Roads,Koregaon Park,Encroachment,2024-04-28,Pending,Medium
+PMC-01199,Roads,Hadapsar,Pothole,2024-05-17,Pending,Low
+PMC-01200,Roads,Wakad,Broken Footpath,2024-08-17,Pending,Low
